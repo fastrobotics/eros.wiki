@@ -10,9 +10,17 @@ The main tenets of eROS are:
 The following are what makes eROS so great!
 
 # Running/building on multiple machines
+## Syncing across devices
+
+## Building on different devices
+
+## Stopping System
+
+## Launching System
 
 # Diagnostics
 
 # Logging
 
 # Communication
+## Message Generation
