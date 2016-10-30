@@ -1,4 +1,4 @@
-# [Current Release](https://github.com/dgitz/eROS/releases/tag/v0.1)
+# [Current Release: Basic Scripting](https://github.com/dgitz/eROS/releases/tag/v0.1)
 # Introduction
 
 eROS is the Enhanced Robot Operating System.  I have created eROS due to some notable limitations and shortcomings in the ROS ecosystem, and to help make my projects more useful.
