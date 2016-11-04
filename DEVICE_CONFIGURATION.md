@@ -15,9 +15,9 @@ The DeviceFile.xml has the following required tags:
    * Joystick: 
 * ParentDevice: What device this device is connected to.  
 * Architecture: The Processor's architecture.  The following architectures are defined:
-   * armv7l: This is the Architecture of the Raspberry Pi
+   * armv7l: This is the Architecture of the Raspberry Pi (ROS Capability Allowed)
    * P8X32: This is the Architecture of the Parallax Propeller
-   * x86_64: This is the standard architecture for all x86 Processors that are 64-bit compliant
+   * x86_64: This is the standard architecture for all x86 Processors that are 64-bit compliant. (ROS Capability Allowed)
 * BoardCount: How many boards are attached to this device.
 * Capability: The Capabilities of a device.  The following Capabilities are defined:
    * ROS: Indicates that this device is running ROS
