@@ -19,6 +19,7 @@ The DeviceFile.xml has the following required tags:
    * armv7l: This is the Architecture of the Raspberry Pi (ROS Capability Allowed)
    * P8X32: This is the Architecture of the Parallax Propeller
    * x86_64: This is the standard architecture for all x86 Processors that are 64-bit compliant. (ROS Capability Allowed)
+   * arm_64: 
 * BoardCount: How many boards are attached to this device.
 * SensorCount: How many sensors are attached to this device.
 * Capability: The Capabilities of a device.  The following Capabilities are defined:
