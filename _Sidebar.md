@@ -1,5 +1,5 @@
 * [Home](https://github.com/dgitz/eROS/wiki)
-* [Communication](https://github.com/dgitz/eROS/wiki/COMMUNICATION)
+* [Communications](https://github.com/dgitz/eROS/wiki/COMMUNICATIONS)
 * [Device Configuration](https://github.com/dgitz/eROS/wiki/DEVICE_CONFIGURATION)
 * [Resource Management](https://github.com/dgitz/eROS/wiki/RESOURCE_MANAGEMENT)
 * [Heartbeat](https://github.com/dgitz/eROS/wiki/HEARTBEAT)
