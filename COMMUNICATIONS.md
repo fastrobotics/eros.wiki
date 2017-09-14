@@ -9,7 +9,7 @@
 | RosMaster                    |                              | 10.0.0.111 |
 
 ## Message Specification
-[message.xml](https://github.com/dgitz/icarus_rover_v2/blob/gpio_board/src/Communication/Message%20Generation/message.xml)
+[message.xml](https://github.com/dgitz/eROS/blob/release/src/Communication/MessageGeneration/message.xml)
 
 ### SPI Messages
 There are currently 2 types of SPI messages: Query and Command.
