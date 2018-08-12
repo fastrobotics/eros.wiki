@@ -1,5 +1,6 @@
 * [Home](https://github.com/dgitz/eROS/wiki)
 * [Scripts](https://github.com/dgitz/eROS/wiki/SCRIPTS)
+* [Launch](https://github.com/dgitz/eROS/wiki/LAUNCH)
 * [Communications](https://github.com/dgitz/eROS/wiki/COMMUNICATIONS)
 * [Device Configuration](https://github.com/dgitz/eROS/wiki/DEVICE_CONFIGURATION)
 * [Resource Management](https://github.com/dgitz/eROS/wiki/RESOURCE_MANAGEMENT)
