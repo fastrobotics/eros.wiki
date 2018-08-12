@@ -3,7 +3,7 @@ To make it easier to work with different ROS devices and to control how and wher
 
 # Usage
 The NodeList.txt file is structured like so:
-
+```
 AlwaysOnNodes = {
     "Node1" => device["Device1"]
     "Node1" => device["Device2"]
@@ -11,6 +11,7 @@ AlwaysOnNodes = {
 RunningNodes = {
     "Node3" => device["Device1"]
 }
+```
 
 The AlwaysOnNodes Section is used to control Nodes that should not be turned off.  An example of this would be the TimeMaster Node that publishes a PPS Output.
 When the eROS StopSystem Script is ran on a device, it ignores any Node that is from this Section.
