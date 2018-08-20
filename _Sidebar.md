@@ -1,4 +1,5 @@
 * [Home](https://github.com/dgitz/eROS/wiki)
+* [Design Goals](https://github.com/dgitz/eROS/wiki/DESIGN-GOALS)
 * [Scripts](https://github.com/dgitz/eROS/wiki/SCRIPTS)
 * [Launch](https://github.com/dgitz/eROS/wiki/LAUNCH)
 * [Communications](https://github.com/dgitz/eROS/wiki/COMMUNICATIONS)
