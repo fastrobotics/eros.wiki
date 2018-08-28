@@ -1,7 +1,4 @@
-# REQUIRES UPDATING
-
 # Overview
-
 
 1. Nodes running on any ROS device.
 One of the design goals for eROS is that most Nodes should be capable of running on any ROS Device.  There are a few exceptions to this:
