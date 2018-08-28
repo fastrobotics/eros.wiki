@@ -1,3 +1,5 @@
+# REQUIRES UPDATING
+
 # Requirements
 Most of these Scripts require knowledge of what ROS devices are available.  This is provided by the DeviceFile.xml, with any device that has the Capability Tag == "ROS".
 
