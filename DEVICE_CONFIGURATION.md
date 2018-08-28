@@ -1,3 +1,5 @@
+# REQUIRES UPDATING
+
 # Device Configuration
 
 A Robot has the following configuration files (stored at /home/robot/config/)
