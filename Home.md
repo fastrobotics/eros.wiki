@@ -1,3 +1,5 @@
+# REQUIRES UPDATING
+
 # [Current Release: Basic Scripting](https://github.com/dgitz/eROS/releases/tag/v0.1)
 # Introduction
 
