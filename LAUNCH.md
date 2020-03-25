@@ -1,5 +1,9 @@
 # Overview
-To make it easier to work with different ROS devices and to control how and where ROS Nodes are launched, a NodeList.txt file is used coupled with an OtherPackageLaunch folder.  This NodeList file contains a map between each ROS Node and the ROS device that it should be run on.  For every ICARUS ROVER V2 ROS Node in this file, there should exist a configuration file in the launch/NodeLaunch/ directory.
+To make it easier to work with different systems and to control the boot process for each module, multiple strategies are defined to run processes at startup.
+# BootLaunch
+These shell scripts will be run on each module at startup.  These can be any shell script and are defined in the following location: /home/robot/config/scenarios/<ACTIVE SCENARIO>/launch/BootLaunch/<HOSTNAME>/
+In this folder place as many shell scripts as desired.
+
 
 # NodeList Usage
 The NodeList.txt file is structured like so:
