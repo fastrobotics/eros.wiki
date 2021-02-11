@@ -16,6 +16,7 @@ Applications may also have their own use cases for diagnostics:
 * Generating error codes that can be tied back to malfunctioning Hardware.
 
 # EROS Diagnostic Philosophy
+* Should not require ROS
 * Diagnostics are NOT to be used as a heartbeat.  Diagnostics should only be generated on an as-needed basis, as they may contain a large amount of data.
 * Diagnostics should be enabled on a node by node basis.  
 * Diagnostics should only be transmitted on change (or requested).  Diagnostics should not be continually published when their data does not significantly change.
