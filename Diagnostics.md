@@ -20,6 +20,9 @@ Applications may also have their own use cases for diagnostics:
   * Component: The enum of a Component that the node represents:
 
 * The following data 
-  * Diagnostic Type: The enum of a Diagnostic Type that the node re
+  * Diagnostic Type: The enum of a Diagnostic Type that the node reports.  A Node can report a diagnostic on multiple diagnostic types.
+  * Level: Each Diagnostic should have a Level attached to it.
+  * Message: A enum containing a summary of the Diagnostic.
+  * Description: A human readable string representing the diagnostic.
 
 
