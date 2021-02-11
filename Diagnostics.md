@@ -1,7 +1,3 @@
-# Future Feature List
-* Diagnostic Aggregator: Collects diagnostics on system and aggregates on Diagnostic Type.
-* Integrate with ROS Diagnostics: http://wiki.ros.org/diagnostics
-
 # Diagnostics Overview
 Diagnostics seem to be more of an after-thought when developing typical ROS applications.  In EROS, Diagnostics are front and center.
 
@@ -37,4 +33,6 @@ The following data should be common across all diagnostics defined on a single n
   * Message: A enum containing a summary of the Diagnostic.
   * Description: A human readable string representing the diagnostic.
 
-
+# Future Feature List
+* Diagnostic Aggregator: Collects diagnostics on system and aggregates on Diagnostic Type.
+* Integrate with ROS Diagnostics: http://wiki.ros.org/diagnostics
