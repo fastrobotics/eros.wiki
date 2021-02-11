@@ -2,3 +2,4 @@
 * [Releases](https://github.com/dgitz/eROS/wiki/Releases)
 * [Messages](https://github.com/dgitz/eROS/wiki/Messages)
 * [Diagnostics](https://github.com/dgitz/eROS/wiki/Diagnostics)
+* [Logger](https://github.com/dgitz/eROS/wiki/Logger)
