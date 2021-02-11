@@ -1,6 +1,8 @@
 # EROS
 Welcome to the EROS Wiki!
 
+[Source Code Documentation](https://dgitz.github.io/eROS/html/index.html)
+
 EROS is: "Enhanced ROS".  For more information on ROS, see: https://www.ros.org/ 
 
 ROS is a great tool for developing software for robotics.  However there are definitely features lacking in ROS that I have encountered over the years, starting with my first forays into ROS Diamondback back in the day.  After more than 25 years of robotics development, I've found that the biggest hurdle with using robotics is knowing exactly what is going on with a robot (good or bad), in a timely fashion.  
