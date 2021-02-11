@@ -5,6 +5,7 @@ The EROS Logger has the following features:
 * Logger writes to text file output that gets reset when the logger is initialized.
 * Logger output text file has the FILE and the LINE Number from the item that requested the log entry.
 * All output is timestamped.
+* Logger can take as an input either "std::string" or a Diagnostic.
 
 # Usage Instructions:
 NOTE: If using the Base Node (future feature) the Logger will automatically be added, all you have to do is write to it.
