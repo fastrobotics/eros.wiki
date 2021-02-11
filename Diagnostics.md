@@ -1,3 +1,8 @@
+# Future Feature List
+* Diagnostic Aggregator: Collects diagnostics on system and aggregates on Diagnostic Type.
+* Integrate with ROS Diagnostics: http://wiki.ros.org/diagnostics
+
+# Diagnostics Overview
 Diagnostics seem to be more of an after-thought when developing typical ROS applications.  In EROS, Diagnostics are front and center.
 
 Diagnostics are useful for the following reasons:
