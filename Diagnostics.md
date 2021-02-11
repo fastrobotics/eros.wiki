@@ -6,5 +6,14 @@ Diagnostics are useful for the following reasons:
 * System Monitoring: An easy to use dashboard to see how well a system is performing would be useful.  There are various tools already in ROS, but they have very limited use case support.
 * How do you design your system from the ground up to be easy to troubleshoot?  Often times in robotics research that aspect tends to get pushed back for future development, but then adding this functionality later on can involve a huge software tear-up.  Why not integrate it from the start?
 
+Applications may also have their own use cases for diagnostics:
+* Arming/Disarming a robot automatically.
+* Generating error codes that can be tied back to malfunctioning Hardware.
+
+# EROS Diagnostic Philosophy
+* Diagnostics are NOT to be used as a heartbeat.  Diagnostics should only be generated on an as-needed basis, as they may contain a large amount of data.
+* Diagnostics should have the following data structure:
+  * Device Name
+  * Node Name
 
 
