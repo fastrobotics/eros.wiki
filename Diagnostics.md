@@ -1,0 +1,10 @@
+Diagnostics seem to be more of an after-thought when developing typical ROS applications.  In EROS, Diagnostics are front and center.
+
+Diagnostics are useful for the following reasons:
+* Function return type: If you write a really cool function to process some data, and the function isn't able to process the data the way you envision, how do you tell the caller what happened?  If you only return a true/false, you lose all context to why that function failed.  If you print out the message to a console window, what happens when you aren't actively monitoring the console?  Of course you can return your own unique parameter, such as an int.  Sometimes a function return might be valid if it returns a "0" value, or sometimes it can be valid for a "1".  Therefore we need a much stronger datatype that can be used and standardized across an application.
+* Logging: Human readable and actionable diagnostics are a primary concern in robotics.  How do you know when your thing isn't working?  What should you do if it's not working?  Simply printing out error cases to a console window just won't do.
+* System Monitoring: An easy to use dashboard to see how well a system is performing would be useful.  There are various tools already in ROS, but they have very limited use case support.
+* How do you design your system from the ground up to be easy to troubleshoot?  Often times in robotics research that aspect tends to get pushed back for future development, but then adding this functionality later on can involve a huge software tear-up.  Why not integrate it from the start?
+
+
+
