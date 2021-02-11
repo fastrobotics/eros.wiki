@@ -19,4 +19,5 @@ In your Node, add the following:
 TO-DO When Base Node is added.
 
 # Future Features
+* Integration with Base Node
 * Integration with ROS Logger
