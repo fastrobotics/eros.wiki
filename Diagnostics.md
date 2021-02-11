@@ -12,8 +12,14 @@ Applications may also have their own use cases for diagnostics:
 
 # EROS Diagnostic Philosophy
 * Diagnostics are NOT to be used as a heartbeat.  Diagnostics should only be generated on an as-needed basis, as they may contain a large amount of data.
-* Diagnostics should have the following data structure:
-  * Device Name
-  * Node Name
+* Diagnostics should be enabled on a node by node basis.  The following data should be common across all diagnostics defined on a single node:
+  * Device Name: The name of the device that the node is currently running on.
+  * Node Name: The unique name of the node that has an instance of a Diagnostics Class.
+  * System: The enum of a System the node represents.  See: 
+  * Subsystem: The enum of a Subsystem that that node represents:
+  * Component: The enum of a Component that the node represents:
+
+* The following data 
+  * Diagnostic Type: The enum of a Diagnostic Type that the node re
 
 
