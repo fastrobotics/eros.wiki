@@ -7,7 +7,6 @@ EROS is: "Enhanced ROS".  For more information on ROS, see: https://www.ros.org/
 * Make troubleshooting robot software easier
 * Make robot software more resilient
 
-# Release
-The current release of EROS is in an Alpha release state, and will be called "ANTMAN" (I'm a fan of the MCU obviously).  
+See the sidebar for more information on this project.  
 
-Release Notes:
+I am very interested in what other people have to say about this project how they can integrate this into their applications.  Please let me know about any feature requests, bugs, etc that you encounter.  
