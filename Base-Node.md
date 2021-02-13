@@ -1,7 +1,7 @@
 A Template for a Node Process and a Base Node is provided. 
 
 # Base Node Process Features:
-
+* 
 # Base Node Features:
 * Timing Loops: Has multiple timing loops that can be used to execute user-defined content at regular intervals.  Includes Loops at rates:
   * 10 Hz
@@ -14,6 +14,7 @@ A Template for a Node Process and a Base Node is provided.
 * Continuously publishes a Node Heartbeat
 * Instantiating a Node Process (user defined code that can be more readily unit tested without the ROS message framework involved).
 * Uses Interrupt Handlers to kill node (no more hanging node executions when you hit Ctrl-C!)
+* Run Node defined Unit Tests while Node is running!  Can be used for troubleshooting.
 
 # Future Features
 * Request Diagnostics
