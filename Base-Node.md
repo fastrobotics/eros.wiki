@@ -1,4 +1,4 @@
-# Call Order
+# Call Order for Initialization
 When using the BaseNodeProcess and the BaseNode, the proper call order is as follows:
 
 NOTE: The following code will not compile, this is for illustrative purposes.
@@ -12,22 +12,28 @@ start(...) {
   process = new SampleNodeProcess();  // Instantiate the Node Process
   initialize_firmware(...) // Set the Firmware Variables
   preinitialize_basenode(...) // Run pre-initialize Node content.  
-  read_launchparameters()  // Node specific configuration values (loaded from launch, xml, etc).
-  process->initialize(...)
-  process->enable_diagnostics(...)
-  process->finish_initialization()
-  finish_initialization()
+  read_launchparameters()  // Node specific configuration 
+  process->initialize(...)  // Initialize the Node Process
+  process->enable_diagnostics(...) // Enable configured Diagnostic Types
+  process->finish_initialization() // Finish initialization of the process
+  finish_initialization() // Any other initialization that needs to happen at the end.
+  request_statechange(Node::State::INITIALIZED);
   return;
 }
 
 preinitialize_basenode(...) {
- * Includes initializing the ROS Node Handle
- * Node Heartbeat, getting the hostname, getting logger level from config, getting loop rates from config, setting up base node pubs, subs, service clients, etc.
+Includes:
+ * Initializing the ROS Node Handle
+ * Node Heartbeat
+ * Getting the hostname
+ * Getting logger level from config
+ * Getting loop rates from config
+ * Setting up base node pubs, subs, service clients, etc.
 }
 
 read_launchparameters() {
-}
-
-finish_initialization() {
+Includes: 
+ * Read node specific configuration values loaded from launch file.
+ * Read node specific configuration values from other config files.
 }
 ```
