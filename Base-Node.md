@@ -1,7 +1,8 @@
 A Template for a Node Process and a Base Node is provided. 
 
 # Base Node Process Features:
-* 
+* Diagnostic Handler: Enable Diagnostics for different Diagnostic Types.  Software can update a specific diagnostic without losing context to other diagnostics.  For example, if a node is executing (DiagnosticType=SOFTWARE), it can just be at an INFO level.  But if the node is having trouble communicating with a sensor (DiagnosticType=SENSORS) that diagnostic can be at a WARN level.  Both of these diagnostics (and more) can be set at the same time.
+
 # Base Node Features:
 * Timing Loops: Has multiple timing loops that can be used to execute user-defined content at regular intervals.  Includes Loops at rates:
   * 10 Hz
