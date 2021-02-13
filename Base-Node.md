@@ -1,3 +1,25 @@
+A Template for a Node Process and a Base Node is provided. 
+
+# Base Node Process Features:
+
+# Base Node Features:
+* Timing Loops: Has multiple timing loops that can be used to execute user-defined content at regular intervals.  Includes Loops at rates:
+  * 10 Hz
+  * 1 Hz
+  * .1 Hz
+  * Noisy .1 Hz (When system is time sync'd, all all timing loops will run at the same time and rate.  This can lead to problems when multiple processes are executing content at the same time causing brief high CPU usage.  This loop runs at .1 Hz with a random time offset to alleviate this problem.
+  * .01 Hz
+  * 3 User configured Loop Rates (Loop1, Loop2, Loop3)
+* Instantiating Logger
+* Continuously publishes a Node Heartbeat
+* Instantiating a Node Process (user defined code that can be more readily unit tested without the ROS message framework involved).
+* Uses Interrupt Handlers to kill node (no more hanging node executions when you hit Ctrl-C!)
+
+# Future Features
+* Request Diagnostics
+* Request Firmware
+* Change Logger Level
+* Request Node State Change
 # Call Order for Initialization
 When using the BaseNodeProcess and the BaseNode, the proper call order is as follows:
 
