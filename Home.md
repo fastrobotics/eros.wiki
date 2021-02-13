@@ -17,7 +17,13 @@ See the sidebar for more information on this project.
 
 I am very interested in what other people have to say about this project how they can integrate this into their applications.  Please let me know about any feature requests, bugs, etc that you encounter.  
 
-# Usage Instructions
+# Install
+(TODO)
+
+```
+sudo apt-get install libncurses5-dev libncursesw5-dev
+
+```
 
 # Future Features
 * System Snapshot
