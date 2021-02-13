@@ -11,7 +11,7 @@ start(...) {
   initialize_diagnostic(...) // Set the Root Diagnostic
   process = new SampleNodeProcess();  // Instantiate the Node Process
   initialize_firmware(...) // Set the Firmware Variables
-  preinitialize_basenode(...) // Run pre-initialize Node content.  Includes initializing the ROS Node Handle, Node Heartbeat, getting the hostname, getting logger level from config, getting loop rates from config, setting up base node pubs, subs, service clients, etc.
+  preinitialize_basenode(...) // Run pre-initialize Node content.  
   read_launchparameters()  // Node specific configuration values (loaded from launch, xml, etc).
   process->initialize(...)
   process->enable_diagnostics(...)
@@ -21,6 +21,8 @@ start(...) {
 }
 
 preinitialize_basenode(...) {
+ * Includes initializing the ROS Node Handle
+ * Node Heartbeat, getting the hostname, getting logger level from config, getting loop rates from config, setting up base node pubs, subs, service clients, etc.
 }
 
 read_launchparameters() {
