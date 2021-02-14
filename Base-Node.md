@@ -62,7 +62,7 @@ Includes:
 }
 ```
 
-# Usage Instructions
+# Creating a new node from the Base Node
 EROS features a cookie cutter template.  To use this you will need to install cookiecutter at the following:  https://cookiecutter.readthedocs.io/en/1.7.2/installation.html
 
 The EROS Template Node is designed to be created under a brand new ROS package.  Here is the folder structure created:
