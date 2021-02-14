@@ -26,41 +26,6 @@ cd ../
 catkin_make
 ```
 
-# Usage
-## Template
-Simply complete the code from eros/template/ into your new workspace.  Change constants as needed and you're set!
-
-## Manual
-```
-In your project CMakeLists.txt, do the following:
-find_package(catkin REQUIRED COMPONENTS 
- eros
-)
-catkin_package(
-  INCLUDE_DIRS include
-  CATKIN_DEPENDS eros
-)
-```
-
-For every library/node using the Base Node Process library, add "baseNodeProcess" to the target_link_libraries() 
-For every library/node using the Base Node library, add "baseNode" to the target_link_libraries()
-
-In your package.xml, add the following:
-```
-<depend>eros</depend>
-```
-
-Then in your node process add:
-```
-#include <eros/BaseNodeProcess.h>
-```
-And in your node add:
-```
-#include <eros/BaseNode.h>
-```
-
-Then just make sure to follow the template examples for the necessary construction of your node and process classes.
-
 # Future Features
 * System Snapshot
 * Auto generate code from template
