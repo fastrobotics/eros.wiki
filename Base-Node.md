@@ -67,9 +67,25 @@ EROS features a cookie cutter template.  To use this you will need to install co
 
 The EROS Template Node is designed to be created under a brand new ROS package.  Here is the folder structure created:
 ```
-|-catkin_ws
-  |- src
-    |- 
+|-catkin_ws/
+  |- src/
+    |- new_package/
+      |- CMakeLists.txt
+      |- include/ (empty)
+      |- launch
+        |- new node.launch
+      |- nodes/
+        |- !!  CMakeLists.txt  Have to create this manually!
+        |- NodeClassName/
+          |- CMakeLists.txt
+          |- NodeClass.cpp
+          |- NodeClass.h
+          |- NodeProcessClass.cpp
+          |- NodeProcessClass.h
+          |- test/
+            |- CMakeLists.txt
+            |- Node Process Unit Test.cpp
+      
 ```
 
 
