@@ -95,7 +95,7 @@ cookiecutter -f eros/auto_template/
 ```
 
 Fill in prompts as desired.  Current prompts are:
-```
+```json
 {
     "author_name": "My Name",
     "author_email": "MyEmail@Email.com",
