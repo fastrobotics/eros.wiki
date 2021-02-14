@@ -95,7 +95,7 @@ cookiecutter -f eros/auto_template/
 ```
 
 Fill in prompts as desired.  Current prompts are:
-
+```
 {
     "author_name": "My Name",
     "author_email": "MyEmail@Email.com",
@@ -109,6 +109,7 @@ Fill in prompts as desired.  Current prompts are:
     "subsystem":"ENTIRE_SYSTEM",
     "component":"ENTIRE_SUBSYSTEM"
 }
+```
 
 Note that this can be ran multiple times to create as many nodes as you want.  You will have to add an entry in the new package/nodes/CMakeLists.txt for each folder to build, like this:
 ```
