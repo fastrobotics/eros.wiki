@@ -3,4 +3,5 @@
 * [Messages](https://github.com/dgitz/eROS/wiki/Messages)
 * [Diagnostics](https://github.com/dgitz/eROS/wiki/Diagnostics)
 * [Logger](https://github.com/dgitz/eROS/wiki/Logger)
+* [System Monitor](https://github.com/dgitz/eROS/wiki/System-Monitor)
 * [Base Node/Process](https://github.com/dgitz/eROS/wiki/Base-Node)
