@@ -94,7 +94,23 @@ cd src
 cookiecutter -f eros/auto_template/ 
 ```
 
-Fill in prompts as desired.  Note that this can be ran multiple times to create as many nodes as you want.  You will have to add an entry in the new package/nodes/CMakeLists.txt for each folder to build, like this:
+Fill in prompts as desired.  Current prompts are:
+
+{
+    "author_name": "My Name",
+    "author_email": "MyEmail@Email.com",
+    "license": "MIT",    
+    "project_name": "test_node",
+    "process_name_binary": "sampleNodeProcess",
+    "process_classname": "SampleNodeProcess",
+    "node_name_binary": "sample_node",
+    "node_classname": "SampleNode",
+    "system":"ROVER",
+    "subsystem":"ENTIRE_SYSTEM",
+    "component":"ENTIRE_SUBSYSTEM"
+}
+
+Note that this can be ran multiple times to create as many nodes as you want.  You will have to add an entry in the new package/nodes/CMakeLists.txt for each folder to build, like this:
 ```
 add_subdirectory(NodeClass1)
 add_subdirectory(NodeClass2)
