@@ -18,15 +18,29 @@ See the sidebar for more information on this project.
 I am very interested in what other people have to say about this project how they can integrate this into their applications.  Please let me know about any feature requests, bugs, etc that you encounter.  
 
 # Install
-(TODO)
-
 ```
 sudo apt-get install libncurses5-dev libncursesw5-dev
-
+cd <ROS WORKSPACE>/src # Wherever your workspace is.
+git clone https://github.com/dgitz/eROS.git
+cd ../
+catkin_make
 ```
 
+# Usage
+## Template
+Simply complete the code from eros/template/ into your new workspace.  Change constants as needed and you're set!
+
+## Manual
+In your project CMakeLists.txt, add the following:
+```
+find_package(catkin REQUIRED COMPONENTS 
+ **eros**
+)
+catkin_package(
+  INCLUDE_DIRS include
+  CATKIN_DEPENDS **eros**
+)
+```
 # Future Features
 * System Snapshot
-* System Monitor
-* Template Node
-* Interface with ROS Console Logger
+* Auto generate code from template
