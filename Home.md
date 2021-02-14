@@ -31,14 +31,16 @@ catkin_make
 Simply complete the code from eros/template/ into your new workspace.  Change constants as needed and you're set!
 
 ## Manual
+```
 In your project CMakeLists.txt, do the following:
 find_package(catkin REQUIRED COMPONENTS 
- **eros**
+ eros
 )
 catkin_package(
   INCLUDE_DIRS include
-  CATKIN_DEPENDS **eros**
+  CATKIN_DEPENDS eros
 )
+```
 
 For every library/node using the Base Node Process library, add "baseNodeProcess" to the target_link_libraries() 
 For every library/node using the Base Node library, add "baseNode" to the target_link_libraries()
