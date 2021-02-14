@@ -97,17 +97,17 @@ cookiecutter -f eros/auto_template/
 Fill in prompts as desired.  Current prompts are:
 ```json
 {
-    "author_name": "My Name",
-    "author_email": "MyEmail@Email.com",
-    "license": "MIT",    
-    "project_name": "test_node",
-    "process_name_binary": "sampleNodeProcess",
-    "process_classname": "SampleNodeProcess",
-    "node_name_binary": "sample_node",
-    "node_classname": "SampleNode",
-    "system":"ROVER",
-    "subsystem":"ENTIRE_SYSTEM",
-    "component":"ENTIRE_SUBSYSTEM"
+    "author_name": "Your Name",
+    "author_email": "Your Email Address",
+    "license": "The name of your license",    
+    "project_name": "The name of your package",
+    "process_name_binary": "The name of the node process binary",
+    "process_classname": "The class name of the node process",
+    "node_name_binary": "The name of the node binary",
+    "node_classname": "The class name of the node binary",
+    "system":"The System the node falls under (see eROS_Definitions.h)",
+    "subsystem":"The Subsystem the node falls under (see eROS_Definitions.h)",
+    "component":"The Component the node falls under (see eROS_Definitions.h)"
 }
 ```
 
