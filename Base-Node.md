@@ -61,3 +61,18 @@ Includes:
  * Read node specific configuration values from other config files.
 }
 ```
+
+# Usage Instructions
+EROS features a cookie cutter template.  To use this you will need to install cookiecutter at the following:  https://cookiecutter.readthedocs.io/en/1.7.2/installation.html
+
+The EROS Template Node is designed to be created under a brand new ROS package.  Here is the folder structure created:
+```
+|-catkin_ws
+  |- src
+    |- 
+```
+
+
+```
+cookiecutter -f eros/auto_template/ 
+```
