@@ -10,3 +10,4 @@
   * [Template](https://github.com/dgitz/eROS/wiki/Base-Node-Template)
   * [Node State Progression](https://github.com/dgitz/eROS/wiki/Node-State-Progression)
   * [Messages, Services and Actions](https://github.com/dgitz/eROS/wiki/Base-Node-Messages,-Services-and-Actions)
+* [Data Logger](https://github.com/dgitz/eROS/wiki/Data-Logger)
