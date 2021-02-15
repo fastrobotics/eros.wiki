@@ -1,1 +1,1 @@
-https://nlamprian.me/blog/software/ros/2018/03/29/ros-bag-recorder/
+No more running ```rosbag record --all``` from the command line again!
