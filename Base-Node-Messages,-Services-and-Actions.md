@@ -8,7 +8,7 @@ A Heartbeat is published at approximately 10 Hz and includes the following infor
 
 Example
 ```
-/catkin_ws$ rostopic echo /sample_node/heartbeat 
+$ rostopic echo /sample_node/heartbeat 
 stamp: 
   secs: 1613389483
   nsecs: 250178248
