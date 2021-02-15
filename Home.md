@@ -25,7 +25,3 @@ git clone https://github.com/dgitz/eROS.git
 cd ../
 catkin_make
 ```
-
-# Future Features
-
-* LOTS More!
