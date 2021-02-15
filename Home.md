@@ -27,6 +27,5 @@ catkin_make
 ```
 
 # Future Features
-* System Snapshot
-* Auto generate code from template
+
 * LOTS More!
