@@ -1,6 +1,6 @@
 The EROS System Monitor is a nice tool to aid in viewing different aspects of a ROS system.
 ![](https://github.com/dgitz/eROS/blob/master/media/SystemMonitor/SystemMonitor_TaskList1.png?raw=true)
-
+![](https://github.com/dgitz/eROS/blob/master/media/SystemMonitor/SystemMonitor_TaskList2.png?raw=true)
 The following features are currently supported:
 - View active nodes (EROS nodes have more info, regular ROS nodes will also show up though).
 - View when the node was last able to be pinged/received a heartbeat from.  Note that if the System Monitor is started after a node has shutdown, it will not see it.
