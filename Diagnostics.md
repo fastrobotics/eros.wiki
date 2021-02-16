@@ -27,7 +27,7 @@ The following data should be common across all diagnostics defined on a single n
   * Subsystem: The enum of a Subsystem that that node represents:
   * Component: The enum of a Component that the node represents:
 
-* The following data 
+* Multiple Diagnostics can be enabled on a Node.  These diagnostics will have the following additional fields:
   * Diagnostic Type: The enum of a Diagnostic Type that the node reports.  A Node can report a diagnostic on multiple diagnostic types.
   * Level: Each Diagnostic should have a Level attached to it.
   * Message: A enum containing a summary of the Diagnostic.
