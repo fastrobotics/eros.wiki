@@ -11,20 +11,26 @@ The EROS Logger has the following features:
 * Can be used in a Node or in a Unit Test
 
 # Examples:
+```
+logger->log_notice("Hello World");
+logger->log_debug("Another String of length: " + std::to_string(2));
+logger->log_diagnostic(diag);
+```
 
-TO-DO When Base Node is added.
+Console Print:
+```
+[16/02/2021 05:20:14 sample_node1]: NOTICE: Initialized.
+[16/02/2021 05:20:14 sample_node1]: NOTICE: Running Node at Rate: 40.00 Hz.
+[16/02/2021 05:20:14 sample_node1]: NOTICE: Configuration Files Loaded.
+[16/02/2021 05:20:14 sample_node1]: INFO: Device:  System: ROVER Subsystem: ENTIRE_SYSTEM Component: ENTIRE_SUBSYSTEM Type: SOFTWARE Message: NOERROR Description: Node Configured.  Initializing.
+[16/02/2021 05:20:14 sample_node1]: NOTICE: Node State: RUNNING
+```
 
-# Usage Instructions:
-NOTE: If using the Base Node (future feature) the Logger will automatically be added, all you have to do is write to it.
-
-## CMakeLists
-In your CMakeLists.txt, update the following entry:
-target_link_libraries(<BINARY> ${catkin_LIBRARIES} ${Boost_LIBRARIES} logger)
-
-## Node
-In your Node, add the following:
-TO-DO When Base Node is added.
-
-# Future Features
-* Integration with Base Node
-* Integration with ROS Logger
+Text File Output:
+```
+[16/02/2021 05:20:14]: NOTICE: /home/robot/catkin_ws/src/eros/src/BaseNode.cpp(99) Initialized.
+[16/02/2021 05:20:14]: NOTICE: /home/robot/catkin_ws/src/eros/src/BaseNode.cpp(190) Running Node at Rate: 40.00 Hz.
+[16/02/2021 05:20:14]: NOTICE: /home/robot/catkin_ws/src/test_node/nodes/SampleNode/SampleNode.cpp(61) Configuration Files Loaded.
+[16/02/2021 05:20:14]: INFO: /home/robot/catkin_ws/src/test_node/nodes/SampleNode/SampleNode.cpp(45) Device:  System: ROVER Subsystem: ENTIRE_SYSTEM Component: ENTIRE_SUBSYSTEM Type: SOFTWARE Message: NOERROR Description: Node Configured.  Initializing.
+[16/02/2021 05:20:14]: NOTICE: /home/robot/catkin_ws/src/test_node/nodes/SampleNode/SampleNode.cpp(55) Node State: RUNNING
+```
