@@ -20,10 +20,16 @@ NodeState: 4
 ```
 
 # Get Node Diagnostics (Service)
-Get the current Node Diagnostics.  A request is made with the following parameters:  Minimum Level and Diagnostic Type.  See eROS_Definitions.h for more info.  Use 0 and 0 to to get all diagnostics reported by the node, Use the specific values to filter on, and use 255 to ignore.  For example, a Node that currently has 3 diagnosics with incrementing levels (INFO(2),NOTICE(3),WARN(4)) and 3 different Diagnostic Types (SOFTWARE(2),DATA_STORAGE(6),SYSTEM_RESOURCE(11)) would give the following based on the request:
-Request: MinLevel=0, DiagnosticType=0: All 3 Diagnostics
-Request: MinLevel=255, DiagnosticType=11: SYSTEM_RESOURCE Diagnostic only
-Request: MinLevel=3, DiagnosticType=255: All Diagnostics that have a Level of 3 and above.
+Get the current Node Diagnostics.  A request is made with the following parameters:  Minimum Level and Diagnostic Type.  See eROS_Definitions.h for more info.  
+
+* Use 0 and 0 to to get all diagnostics reported by the node.
+* Use the specific values to filter on (Minimum Level or Diagnostic Type).
+* Use 255 to ignore (Minimum Level or Diagnostic Type).
+
+For example, a Node that currently has 3 diagnosics with incrementing levels (INFO(2),NOTICE(3),WARN(4)) and 3 different Diagnostic Types (SOFTWARE(2),DATA_STORAGE(6),SYSTEM_RESOURCE(11)) would give the following based on the request:
+* Request: MinLevel=0, DiagnosticType=0: All 3 Diagnostics
+* Request: MinLevel=255, DiagnosticType=11: SYSTEM_RESOURCE Diagnostic only
+* Request: MinLevel=3, DiagnosticType=255: All Diagnostics that have a Level of 3 and above.
 
 # Logger Level (Service)
 Change the current Logger Level.  A request is made with the following parameters: Verbosity (all CAPS).  Example:
