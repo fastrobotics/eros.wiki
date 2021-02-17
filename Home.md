@@ -30,7 +30,9 @@ catkin_make
 Update your package CMakeLists.txt:
 ```
 find_package(catkin REQUIRED COMPONENTS
+...
   eros
+...
 )
 ```
 
