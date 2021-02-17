@@ -38,3 +38,7 @@ Update your package.xml:
 ```
 <depend>eros</depend>
 ```
+OR
+```
+<build_depend>eros</build_depend>
+```
