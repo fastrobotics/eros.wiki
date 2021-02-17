@@ -27,7 +27,7 @@ Execute the following:
 ```
 cd <ROS WORKSPACE>
 cd src
-cookiecutter -f eros/auto_template/ 
+cookiecutter -f eROS/auto_template/ 
 ```
 
 Fill in prompts as desired.  Current prompts are:
