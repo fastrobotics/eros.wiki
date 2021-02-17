@@ -25,3 +25,16 @@ git clone https://github.com/dgitz/eROS.git
 cd ../
 catkin_make
 ```
+
+# Usage in your Package
+Update your package CMakeLists.txt:
+```
+find_package(catkin REQUIRED COMPONENTS
+  eros
+)
+```
+
+Update your package.xml:
+```
+<depend>eros</depend>
+```
