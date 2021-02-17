@@ -6,6 +6,7 @@ The following features are currently supported:
 - View when the node was last able to be pinged/received a heartbeat from.  Note that if the System Monitor is started after a node has shutdown, it will not see it.
 - Node will change color based on its current operation state.
 - System Monitor is still an EROS Node, so all output file information is available.
+- View Node Firmware version (if Node is an EROS Node).  Select Task (up/down keys) and press "F".
 
 # Usage Instructions:
 After building the eros application, simply run:
