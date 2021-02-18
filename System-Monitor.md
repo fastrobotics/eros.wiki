@@ -7,6 +7,7 @@ The following features are currently supported:
 - Node will change color based on its current operation state.
 - System Monitor is still an EROS Node, so all output file information is available.
 - View Node Firmware version (if Node is an EROS Node).  Select Task (up/down keys) and press "F".
+- Change Node Log Level (if Node is an EROS Node). Select Task (up/down keys), press "L" and then press 1-6 (DEBUG-FATAL).
 
 # Usage Instructions:
 After building the eros application, simply run:
