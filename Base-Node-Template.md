@@ -47,8 +47,6 @@ Fill in prompts as desired.  Current prompts are:
 }
 ```
 
-Note that this can be ran multiple times to create as many nodes as you want.  You will have to add an entry in the new package/nodes/CMakeLists.txt for each folder to build, like this:
-```
-add_subdirectory(NodeClass1)
-add_subdirectory(NodeClass2)
-```
+Note that this can be ran multiple times to create as many nodes as you want.
+
+You can then go to your <ROS WORKSPACE> and run catkin_make.
