@@ -19,8 +19,5 @@ rosrun eros system_monitor
 ```
 # Future Features
 - Show CPU, RAM, PID of Nodes
-- Control Node States (Reset,Pause,Run, etc)
-- Change Logger Level of Nodes
-- View Firmware of Nodes
 - View Device information (available RAM, CPU, Disk Usage, etc)
 - Snapshot request
