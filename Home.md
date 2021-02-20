@@ -16,6 +16,14 @@ The purpose of EROS is the following:
 See the sidebar for more information on this project.  
 
 I am very interested in what other people have to say about this project how they can integrate this into their applications.  Please let me know about any feature requests, bugs, etc that you encounter.  
+# Compatability
+This package is currently compatible with the following architectures:
+* Any x86/64 compatible system
+* AArch Linux (such as a Jetson Nano)
+* ARM7L (such as Raspberry Pi 2 or 3)
+There are currently only a few features of eROS that actually need to be compatible with these architectures:
+  * Resource Monitor
+If you would like to use this in your project on an architecture that is not currently supported (but is still ROS compliant), let me know and I'll see what I can do to help.  
 
 # Install
 ```
