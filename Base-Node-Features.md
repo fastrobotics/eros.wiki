@@ -14,9 +14,10 @@
 * Instantiating a Node Process (user defined code that can be more readily unit tested without the ROS message framework involved).
 * Uses Interrupt Handlers to kill node (no more hanging node executions when you hit Ctrl-C!)
 * Run Node defined Unit Tests while Node is running!  Can be used for troubleshooting.
-
-# Future Features
-* Request Diagnostics
-* Request Firmware
+* Reports Resource Usage of a Node (CPU, RAM in perc)
+* Request diagnostics active on a Node
+* Request current Firmware version
 * Change Logger Level
 * Request Node State Change
+
+# Future Features
