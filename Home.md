@@ -24,6 +24,8 @@ cd <ROS WORKSPACE>/src # Wherever your workspace is.
 git clone https://github.com/dgitz/eROS.git
 cd ../
 catkin_make
+mkdir -p ~/var/log/output/ # For Log output files
+catkin_make run_tests_eros
 ```
 
 # Usage in your Package
