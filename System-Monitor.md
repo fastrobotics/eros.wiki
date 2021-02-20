@@ -5,6 +5,7 @@ The following features are currently supported:
 * View active nodes (EROS nodes have more info, regular ROS nodes will also show up though).
 * View when the node was last able to be pinged/received a heartbeat from.  Note that if the System Monitor is started after a node has shutdown, it will not see it.
 * Node will change color based on its current operation state.
+* Node will show PID, CPU and RAM Used (in perc)
 * System Monitor is still an EROS Node, so all output file information is available.
 * Select Task (up/down) and perform the following:
   * View Node Diagnostics (eROS Nodes Only). Press "D".
@@ -18,6 +19,5 @@ After building the eros application, simply run:
 rosrun eros system_monitor
 ```
 # Future Features
-- Show CPU, RAM, PID of Nodes
 - View Device information (available RAM, CPU, Disk Usage, etc)
 - Snapshot request
