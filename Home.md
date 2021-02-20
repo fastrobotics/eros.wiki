@@ -24,6 +24,7 @@ This package is currently compatible with the following architectures:
 
 There are currently only a few features of eROS that actually need to be compatible with these architectures:
   * Resource Monitor
+
 If you would like to use this in your project on an architecture that is not currently supported (but is still ROS compliant), let me know and I'll see what I can do to help.  
 
 # Install
