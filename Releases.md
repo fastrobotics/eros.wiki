@@ -1,10 +1,10 @@
-## ELECTRA
+## ELECTRA (Not Released Yet...)
 
-## DOCTORSTRANGE
+## DOCTORSTRANGE (Not Released Yet...)
 Doctor Strage is a future planned release for eROS.  Its main features will include:
 * Diagnostics Aggregator and support in System Monitor
 
-## CAPTAINMARVEL
+## CAPTAINMARVEL (Not Released Yet...)
 Captain Marvel is a future planned release for eROS.  Its main features will include:
 * Support for better ros config file management.
 * Support for better software synchronization abilities
