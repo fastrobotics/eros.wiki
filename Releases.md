@@ -1,3 +1,15 @@
+## ELECTRA
+
+## DOCTORSTRANGE
+Doctor Strage is a future planned release for eROS.  Its main features will include:
+* Diagnostics Aggregator and support in System Monitor
+
+## CAPTAINMARVEL
+Captain Marvel is a future planned release for eROS.  Its main features will include:
+* Support for better ros config file management.
+* Support for better software synchronization abilities
+* Device and System Snapshot
+
 ## BLACKWIDOW
 Black Widow is a pending release of eROS.  It includes the following features:
 * Base Process/Node Template (using cookiecutter)
