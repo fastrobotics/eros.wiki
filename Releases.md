@@ -10,7 +10,7 @@ Captain Marvel is a future planned release for eROS.  Its main features will inc
 * Support for better software synchronization abilities
 * Device and System Snapshot
 
-## BLACKWIDOW
+## ** BLACKWIDOW
 Black Widow is a pending release of eROS.  It includes the following features:
 * Base Process/Node Template (using cookiecutter)
 * Lots of improvements to System Monitor, such as showing process resource usage, device resource availability, process diagnostic information, etc.
