@@ -17,7 +17,7 @@ Black Widow is a pending release of eROS.  It includes the following features:
 * First release that supports Raspberry Pi and Jetson Nano 
 * Various bug fixes
 
-- [BLACKWIDOW00](...) Released SOON!
+- [BLACKWIDOW00](https://github.com/dgitz/eROS/releases/tag/BLACKWIDOW00) Released 22-Feb-2021
 
 ## ANTMAN
 Antman is the first release for eROS.  It included the following features:
