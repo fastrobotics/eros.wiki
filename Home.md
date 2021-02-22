@@ -33,6 +33,7 @@ sudo apt-get install libncurses5-dev libncursesw5-dev
 cd <ROS WORKSPACE>/src # Wherever your workspace is.
 git clone https://github.com/dgitz/eROS.git
 cd ../
+rosdep install eros
 catkin_make
 mkdir -p ~/var/log/output/ # For Log output files
 catkin_make run_tests_eros
