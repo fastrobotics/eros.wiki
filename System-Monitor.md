@@ -22,4 +22,3 @@ After building the eros application, simply run:
 rosrun eros system_monitor
 ```
 # Future Features
-- System Snapshot request
