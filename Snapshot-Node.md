@@ -6,7 +6,6 @@ A Snapshot Node is ran on every ROS Device.
 * Configuration file is Architecture specific to allow for different commands to be ran.
 
 # Future Features
-* Generate System Snapshot from System Monitor
 * System Snapshot is a collection of Device Snapshots and ROS Bag's.
 * Device Snapshot will copy files and folders as specified in configuration file.
 * Generate a ROS Bag snapshot and pack into System Snapshot
