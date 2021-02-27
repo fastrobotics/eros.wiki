@@ -5,7 +5,6 @@ A Snapshot Node is ran on every ROS Device.
 * Runs the configured commands in the xml file and outputs to a file, when the Device Snapshot is generated collects this information into a zip file.
 * Configuration file is Architecture specific to allow for different commands to be ran.
 * Configuration file allows arbitrary file and folder copy to device snapshot.
+* System Snapshot includes ROS Bag files from Data Logger Node
 
 # Future Features
-* System Snapshot is a collection of Device Snapshots and ROS Bag's.
-* Generate a ROS Bag snapshot and pack into System Snapshot
