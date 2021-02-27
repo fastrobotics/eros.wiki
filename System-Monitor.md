@@ -15,7 +15,7 @@ The following features are currently supported:
 * View Device Information (only for Devices running the eROS Master Node)
   * Shows Available CPU, RAM and Disk (in Percentage)
   * Shows Device Load Factor (scaled by number of processors on the device) in 1, 5 and 15 min bins.
-* Request Device Snapshots (for all devices running snapshot node currently).
+* Request System Snapshot (System Snapshot is made up of individual Device Snapshots).
 # Usage Instructions:
 After building the eros application, simply run:
 ```
