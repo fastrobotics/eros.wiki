@@ -8,5 +8,4 @@ A Snapshot Node is ran on every ROS Device.
 
 # Future Features
 * System Snapshot is a collection of Device Snapshots and ROS Bag's.
-* Device Snapshot will copy files and folders as specified in configuration file.
 * Generate a ROS Bag snapshot and pack into System Snapshot
