@@ -4,6 +4,7 @@
 * [Diagnostics](https://github.com/dgitz/eROS/wiki/Diagnostics)
 * [Logger](https://github.com/dgitz/eROS/wiki/Logger)
 * [System Monitor](https://github.com/dgitz/eROS/wiki/System-Monitor)
+* [Scripts](https://github.com/dgitz/eROS/wiki/Scripts)
 * Base Node/Process
   * [Features](https://github.com/dgitz/eROS/wiki/Base-Node-Features)
   * [General Overview](https://github.com/dgitz/eROS/wiki/Base-Node-Overview)
