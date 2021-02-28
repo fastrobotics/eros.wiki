@@ -35,8 +35,8 @@ The following is a brief guide for setup operations on these different devices.
   `sudo apt-get install libncurses5-dev libncursesw5-dev`\
 1. Follow the typical ROS Raspberry Pi Melodic (ros_comm) install instructions (use "/home/robot/catkin_ws" as your workspace): http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi
 1. Install the following packages (by using the section "Adding Released Packages" as your guide)\
- - rosbag\
- - actionlib\
+  - rosbag
+  - actionlib
 1. Depending on what type of device this is (i.e. lower end Raspberry Pi or higher end) you may or may not want to use this device to actually build content, just to use pre-built content.
 
 ## Build Server
