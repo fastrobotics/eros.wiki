@@ -27,17 +27,7 @@ There are currently only a few features of eROS that actually need to be compati
 
 If you would like to use this in your project on an architecture that is not currently supported (but is still ROS compliant), let me know and I'll see what I can do to help.
 
-# Install
-```
-sudo apt-get install libncurses5-dev libncursesw5-dev
-cd <ROS WORKSPACE>/src # Wherever your workspace is.
-git clone https://github.com/dgitz/eROS.git
-cd ../
-rosdep install eros
-catkin_make
-mkdir -p ~/var/log/output/ # For Log output files
-catkin_make run_tests_eros
-```
+Installation instructions for each of these supported device types are on the side, under "Device Deployment"
 
 # Usage in your Package
 Update your package CMakeLists.txt:
