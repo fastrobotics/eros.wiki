@@ -12,7 +12,7 @@ The following is a brief guide for setup operations on these different devices.
 1. Install the following dependencies: `sudo apt-get install libncurses5-dev libncursesw5-dev`
 1. Create the following directories: 
 
-`mkdir -p ~/var/log/output/ # For Log output files`
+`mkdir -p ~/var/log/output/ # For Log output files
 `mkdir -p ~/storage/stage/`
 
 1. Follow the typical ROS Melodic install instructions (use "/home/robot/catkin_ws" as your workspace): http://wiki.ros.org/melodic/Installation/Ubuntu
