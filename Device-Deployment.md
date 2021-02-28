@@ -11,6 +11,7 @@ The following is a brief guide for setup operations on these different devices.
 
 # EVERY (ROS) Device:
 1. Create the following directories: \
+  `mkdir -p ~/config/ # For General Config`\
   `mkdir -p ~/var/log/output/ # For Log output files`\
   `mkdir -p ~/storage/stage/ # Stage directory for device and system snapshots.`\
   `mkdir -p ~/storage/DATALOGS/ # Directory to store ROS bag files.`\
