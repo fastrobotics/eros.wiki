@@ -12,10 +12,10 @@ The following is a brief guide for setup operations on these different devices.
 # EVERY Device:
 1. Create the following directories: \
   `mkdir -p ~/var/log/output/ # For Log output files`\
-  `mkdir -p ~/storage/stage/` # Stage directory for device and system snapshots.\
-  `mkdir -p ~/storage/DATALOGS/` # Directory to store ROS bag files.\
-  `mkdir -p ~/storage/SNAPSHOT/DEVICESNAPSHOT/` # Directory to store generated Device Snapshots. \
-  `mkdir -p ~/storage/SNAPSHOT/SYSTEMSNAPSHOT/` # Directory to store generated System Snapshots. \
+  `mkdir -p ~/storage/stage/ # Stage directory for device and system snapshots.`\
+  `mkdir -p ~/storage/DATALOGS/ # Directory to store ROS bag files.`\
+  `mkdir -p ~/storage/SNAPSHOT/DEVICESNAPSHOT/ # Directory to store generated Device Snapshots. `\
+  `mkdir -p ~/storage/SNAPSHOT/SYSTEMSNAPSHOT/ # Directory to store generated System Snapshots. `\
 
 
 # X86_64
