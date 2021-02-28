@@ -9,9 +9,9 @@ Here are some basic assumptions:
 The following is a brief guide for setup operations on these different devices.
 
 # X86_64
-1. Install the following dependencies: 
+1. Install the following dependencies:\
   `sudo apt-get install libncurses5-dev libncursesw5-dev`
-1. Create the following directories: 
+1. Create the following directories: \
   `mkdir -p ~/var/log/output/ # For Log output files`\
   `mkdir -p ~/storage/stage/`
 
