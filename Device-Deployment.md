@@ -37,7 +37,7 @@ The following is a brief guide for setup operations on these different devices.
 1. Install the following packages (by using the section "Adding Released Packages" as your guide): `rosbag actionlib`
 1. Depending on what type of device this is (i.e. lower end Raspberry Pi or higher end) you may or may not want to use this device to actually build content, just to use pre-built content.  Note that if you want to use as only a No Build Target, you will still need to have another device on your network that has the same architecture that can be used as a Build Server.
 
-## Build Server
+## ARMV7L Build Server
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eROS.git`
 1. Go back to your catkin_ws directory
@@ -45,7 +45,7 @@ The following is a brief guide for setup operations on these different devices.
   `rosdep install eros`\
   `catkin_make` \
   `catkin_make run_tests_eros`
-## No Build Target
+## ARMV7L No Build Target
 1. Go to your workspace/src folder and clone eROS: \
   `git clone --branch small_target https://github.com/dgitz/eROS.git`
 1. Go back to your catkin_ws directory
@@ -53,3 +53,5 @@ The following is a brief guide for setup operations on these different devices.
   `rosdep install eros`\
   `catkin_make`
 
+# AARCH 
+1. Follow the same setup steps as the X86_64 section.  You may or may not wish to add extra packages, typically the ROS bare-bones setup will be just fine.
