@@ -12,6 +12,9 @@ Used to sync software to different devices.  Here are some features:
 - The idea with this mode is to take advantage of one device's higher processing capabilities to act as a build server (that may or may not be the same architecture as the development system) and copy those binaries built on the build server to any other specified targets.  
 - Sync's all folders marked "Source" and "Config" to first specified target, optionally builds them, and then the first target then syncs to all following targets with all folders marked "Config" and "Binary".  
 
+Run the script:
+```python3 scripts/syncSoftware.py --help``` 
+
 
 ## Future Features
 - When syncing binaries, checks remote with origin architecture
