@@ -28,7 +28,7 @@ The following is a brief guide for setup operations on these different devices.
   `git clone https://github.com/dgitz/eROS.git`
 1. Go back to your catkin_ws directory
 1. Install all dependencies, build eROS and run unit tests.
-`rosdep install eros
-catkin_make
-catkin_make run_tests_eros`
+  `rosdep install eros`\
+  `catkin_make`\
+  `catkin_make run_tests_eros`\
 
