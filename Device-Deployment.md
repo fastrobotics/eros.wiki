@@ -9,7 +9,7 @@ Here are some basic assumptions:
 
 The following is a brief guide for setup operations on these different devices.
 
-# EVERY Device:
+# EVERY (ROS) Device:
 1. Create the following directories: \
   `mkdir -p ~/var/log/output/ # For Log output files`\
   `mkdir -p ~/storage/stage/ # Stage directory for device and system snapshots.`\
