@@ -13,6 +13,10 @@ The purpose of EROS is the following:
 * Make troubleshooting robot software easier
 * Make robot software more resilient
 
+Sister Repositories:
+[robot_dev](https://github.com/dgitz/robot_dev/wiki)
+[ros_hats](https://github.com/dgitz/ros_hats/wiki)
+
 See the sidebar for more information on this project.  
 
 I am very interested in what other people have to say about this project how they can integrate this into their applications.  Please let me know about any feature requests, bugs, etc that you encounter.  
