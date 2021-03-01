@@ -32,6 +32,8 @@ The following is a brief guide for setup operations on these different devices.
   `catkin_make run_tests_eros`
 
 # ARM7VL
+1. Add user to dialout group
+1. Set permissions on gpio by following this link: https://www.raspberrypi.org/forums/viewtopic.php?t=8999
 1. Install the following dependencies:\
   `sudo apt-get install libncurses5-dev libncursesw5-dev libtinyxml-dev`
 1. Follow the typical ROS Raspberry Pi Melodic (ros_comm) install instructions (use "/home/robot/catkin_ws" as your workspace): http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Melodic%20on%20the%20Raspberry%20Pi
