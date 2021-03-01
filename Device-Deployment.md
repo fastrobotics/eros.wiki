@@ -32,7 +32,7 @@ The following is a brief guide for setup operations on these different devices.
   `catkin_make run_tests_eros`
 
 # ARM7VL
-1. Add user to dialout group: `sudo usermod -a -G dialout robot`
+1. Add user to dialout group: `sudo usermod -a -G gpio robot`
 1. Set permissions on gpio by following this link: https://www.raspberrypi.org/forums/viewtopic.php?t=8999
 1. Install the following dependencies:\
   `sudo apt-get install libncurses5-dev libncursesw5-dev libtinyxml-dev`
