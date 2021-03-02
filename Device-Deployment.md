@@ -51,6 +51,7 @@ The following is a brief guide for setup operations on these different devices.
 ## ARMV7L No Build Target
 1. Go to your workspace/src folder and clone eROS: \
   `git clone --branch small_target https://github.com/dgitz/eROS.git`
+  `git clone --branch small_target https://github.com/dgitz/ros_hats.git`
 1. Go back to your catkin_ws directory
 1. Install all dependencies, build eROS and run unit tests.\
   `rosdep install eros`\
