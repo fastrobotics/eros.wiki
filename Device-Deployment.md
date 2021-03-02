@@ -17,7 +17,7 @@ The following is a brief guide for setup operations on these different devices.
   `mkdir -p ~/storage/DATALOGS/ # Directory to store ROS bag files.`\
   `mkdir -p ~/storage/SNAPSHOT/DEVICESNAPSHOT/ # Directory to store generated Device Snapshots. `\
   `mkdir -p ~/storage/SNAPSHOT/SYSTEMSNAPSHOT/ # Directory to store generated System Snapshots. `\
-1. Install the json parser:
+1. Install the json parser:\
   `cd ~/`\
   `mkdir -p other_packages`\
   `git clone https://github.com/nlohmann/json.git`\
@@ -25,7 +25,7 @@ The following is a brief guide for setup operations on these different devices.
   `mkdir build && cd build`\
   `cmake ..`\
   `make`\
-  `sudo make install`\
+  `sudo make install`
 
 # X86_64
 1. Install the following dependencies:\
