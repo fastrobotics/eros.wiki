@@ -26,6 +26,7 @@ The following is a brief guide for setup operations on these different devices.
   `cmake ..`\
   `make`\
   `sudo make install`
+1. Install the following dependencies: `sudo apt install gpsd libgps-dev`
 
 # X86_64
 1. Install the following dependencies:\
