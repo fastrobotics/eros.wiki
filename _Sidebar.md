@@ -13,5 +13,6 @@
   * [Node State Progression](https://github.com/dgitz/eROS/wiki/Node-State-Progression)
   * [Messages, Services and Actions](https://github.com/dgitz/eROS/wiki/Base-Node-Messages,-Services-and-Actions))
 * [Master Node](https://github.com/dgitz/eROS/wiki/Master-Node)
+* [Diagnostic Node](https://github.com/dgitz/eROS/wiki/Diagnostic-Node)
 * [Data Logger](https://github.com/dgitz/eROS/wiki/Data-Logger)
 * [Snapshot Node](https://github.com/dgitz/eROS/wiki/Snapshot-Node)
