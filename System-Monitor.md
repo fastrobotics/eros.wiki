@@ -16,6 +16,7 @@ The following features are currently supported:
   * Shows Available CPU, RAM and Disk (in Percentage)
   * Shows Device Load Factor (scaled by number of processors on the device) in 1, 5 and 15 min bins.
 * Request System Snapshot (System Snapshot is made up of individual Device Snapshots).
+* View Aggregate of System Diagnostics (press "D" to toggle Task/System mode).
 # Usage Instructions:
 After building the eros application, simply run:
 ```
