@@ -17,6 +17,7 @@ The purpose of EROS is the following:
 \
   * [robot_dev](https://github.com/dgitz/robot_dev/wiki) 
   * [ros_hats](https://github.com/dgitz/ros_hats/wiki)
+  * [ros_display_hats](https://github.com/dgitz/ros_display_hats/wiki)
 
 See the sidebar for more information on this project.  
 
