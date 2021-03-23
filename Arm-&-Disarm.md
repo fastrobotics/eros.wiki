@@ -1,3 +1,6 @@
+# Purpose
+The purpose of the Arm/Disarm logic is to disable defined actuators/set default values on those actuators when the system is NOT in an "ARMED" state.
+
 # Configuration
 - To enable the Default Ready To Arm ROS Publisher, enable the Publisher before the call to "preinitialize_basenode" via: `enable_ready_to_arm_pub(true);`
 - The Safety Node needs to be configured and running.  See: [Safety Node](https://github.com/dgitz/eROS/wiki/Safety-Node)
