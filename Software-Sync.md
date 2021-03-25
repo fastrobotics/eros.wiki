@@ -46,6 +46,9 @@ Used to sync software to different devices.  Here are some features:
     </Folders>
 </SyncConfigFile>
 ```
+1. Add other Folders as needed.
+  * `Name` is a user defined Name, does not have to match anything.
+  
 # Usage
 ## Sync Mode: build_server
 - Essentially syncs all folders marked "Source" and "Config" to the specified target(s) and optionally builds them.  
