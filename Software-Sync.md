@@ -1,6 +1,4 @@
-eROS tries to make your life easier with some nice scripts.  Here's an overview:
-
-# syncSoftware.py
+# Software Sync
 Used to sync software to different devices.  Here are some features:
 - Configurable directories to sync (currently hard-coded in script) that has the following types "Source","Config", and "Binary"
 - Can specify to build on target device after syncing
