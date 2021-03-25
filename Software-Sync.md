@@ -3,6 +3,10 @@ Used to sync software to different devices.  Here are some features:
 - Configurable directories to sync (currently hard-coded in script) that has the following types "Source","Config", and "Binary"
 - Can specify to build on target device after syncing
 
+# Configuration
+1. Create a config directory (if not already done).  Default: `/home/robot/config/`
+1. Create a SyncConfig.xml file in this directory.
+# Usage
 ## Sync Mode: build_server
 - Essentially syncs all folders marked "Source" and "Config" to the specified target(s) and optionally builds them.  
 
