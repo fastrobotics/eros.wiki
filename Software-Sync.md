@@ -6,11 +6,43 @@ Used to sync software to different devices.  Here are some features:
 # Configuration
 1. Create a config directory (if not already done).  Default: `/home/robot/config/`
 1. Create a SyncConfig.xml file in this directory.
-1. Create the basic file information by copying/pasting this into this new file:
+1. Create the basic file information by copying/pasting this into this new file: (make sure to change catkin workspace and user directories as appropriate)
 ```xml
 <?xml version="1.0" ?>
 <SyncConfigFile>
     <Folders>
+        <Folder>
+            <Name>eROS</Name>
+            <Type>Source</Type>
+            <Directory>/home/robot/catkin_ws/src/eROS/</Directory>
+            <Architecture>x86_64</Architecture>
+            <Architecture>armv7l</Architecture>
+            <Architecture>aarch64</Architecture>
+        </Folder>
+        <Folder>
+            <Name>main_config</Name>
+            <Type>Config</Type>
+            <Directory>/home/robot/config/</Directory>
+            <Architecture>x86_64</Architecture>
+            <Architecture>armv7l</Architecture>
+            <Architecture>aarch64</Architecture>
+        </Folder>
+        <Folder>
+            <Name>main_devel</Name>
+            <Type>Binary</Type>
+            <Directory>/home/robot/catkin_ws/devel/</Directory>
+            <Architecture>x86_64</Architecture>
+            <Architecture>armv7l</Architecture>
+            <Architecture>aarch64</Architecture>
+        </Folder>
+        <Folder>
+            <Name>main_build</Name>
+            <Type>Binary</Type>
+            <Directory>/home/robot/catkin_ws/build/</Directory>
+            <Architecture>x86_64</Architecture>
+            <Architecture>armv7l</Architecture>
+            <Architecture>aarch64</Architecture>
+        </Folder>
     </Folders>
 </SyncConfigFile>
 ```
