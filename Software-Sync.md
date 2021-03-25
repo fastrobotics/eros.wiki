@@ -6,6 +6,14 @@ Used to sync software to different devices.  Here are some features:
 # Configuration
 1. Create a config directory (if not already done).  Default: `/home/robot/config/`
 1. Create a SyncConfig.xml file in this directory.
+1. Create the basic file information by copying/pasting this into this new file:
+```xml
+<?xml version="1.0" ?>
+<SyncConfigFile>
+    <Folders>
+    </Folders>
+</SyncConfigFile>
+```
 # Usage
 ## Sync Mode: build_server
 - Essentially syncs all folders marked "Source" and "Config" to the specified target(s) and optionally builds them.  
