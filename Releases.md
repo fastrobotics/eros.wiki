@@ -13,7 +13,7 @@ Captain Marvel is the latest release for eROS.  Its main features includes:
 
 - [CAPTAINMARVEL00](https://github.com/dgitz/eROS/releases/tag/CAPTAINMARVEL00) Released 11-April-2021
 
-## ** BLACKWIDOW
+## BLACKWIDOW
 Black Widow is a previous release of eROS.  It includes the following features:
 * Base Process/Node Template (using cookiecutter)
 * Lots of improvements to System Monitor, such as showing process resource usage, device resource availability, process diagnostic information, etc.
