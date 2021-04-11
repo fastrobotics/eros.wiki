@@ -2,16 +2,19 @@
 
 ## DOCTORSTRANGE (Not Released Yet...)
 Doctor Strage is a future planned release for eROS.  Its main features will include:
-* Diagnostics Aggregator and support in System Monitor
 
-## CAPTAINMARVEL (Not Released Yet...)
-Captain Marvel is a future planned release for eROS.  Its main features will include:
-* Support for better ros config file management.
+## ** CAPTAINMARVEL
+Captain Marvel is the latest release for eROS.  Its main features includes:
 * Support for better software synchronization abilities
 * Device and System Snapshot
+* Diagnostics Aggregator and support in System Monitor
+* Better templates
+* Better documentation (Now uses GitHub to host API documentation)
+
+- [CAPTAINMARVEL00](https://github.com/dgitz/eROS/releases/tag/CAPTAINMARVEL00) Released 11-April-2021
 
 ## ** BLACKWIDOW
-Black Widow is a pending release of eROS.  It includes the following features:
+Black Widow is a previous release of eROS.  It includes the following features:
 * Base Process/Node Template (using cookiecutter)
 * Lots of improvements to System Monitor, such as showing process resource usage, device resource availability, process diagnostic information, etc.
 * First release that supports Raspberry Pi and Jetson Nano 
