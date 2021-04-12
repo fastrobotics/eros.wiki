@@ -6,5 +6,5 @@ Inspect what templates are currently available and determine if these will fit y
 **EROS-CLASS** (auto_template/class)\
 **EROS-NODE** (auto_template/node)
 
-To create content from a template, simply use the script ```python scripts\create_from_template.py``` and follow the prompts.
+To create content from a template, simply use the script: ```python scripts\create_from_template.py``` and follow the prompts.
 After the generation of the content is complete, instructions will automatically be provided (or can be viewed in the template under "ExtraInstructions.md") so that you can use this new content in your package.
