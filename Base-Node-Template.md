@@ -1,52 +1,10 @@
 # Creating a new node from the Base Node
-EROS features a cookie cutter template.  To use this you will need to install cookiecutter at the following:  https://cookiecutter.readthedocs.io/en/1.7.2/installation.html
+EROS features a few cookie cutter templates.  To use these you will need to install cookiecutter at the following:  https://cookiecutter.readthedocs.io/en/1.7.2/installation.html
 
-The EROS Template Node is designed to be created under a brand new ROS package.  Here is the folder structure created:
-```
-|-catkin_ws/
-  |- src/  !! Cookie Cutter executed from this directory
-    |- new_package/ 
-      |- CMakeLists.txt
-      |- include/ (empty)
-      |- launch
-        |- new node.launch
-      |- nodes/
-        |- !!  CMakeLists.txt  Have to create this manually!
-        |- NodeClassName/
-          |- CMakeLists.txt
-          |- NodeClass.cpp
-          |- NodeClass.h
-          |- NodeProcessClass.cpp
-          |- NodeProcessClass.h
-          |- test/
-            |- CMakeLists.txt
-            |- Node Process Unit Test.cpp
-      
-```
-Execute the following:
-```
-cd <ROS WORKSPACE>
-cd src
-cookiecutter -f eROS/auto_template/ 
-```
+# Usage
+Inspect what templates are currently available and determine if these will fit your application needs.  These include:
+**EROS-CLASS** (auto_template/class)
+**EROS-NODE** (auto_template/node)
 
-Fill in prompts as desired.  Current prompts are:
-```json
-{
-    "author_name": "Your Name",
-    "author_email": "Your Email Address",
-    "license": "The name of your license",    
-    "project_name": "The name of your package",
-    "process_name_binary": "The name of the node process binary",
-    "process_classname": "The class name of the node process",
-    "node_name_binary": "The name of the node binary",
-    "node_classname": "The class name of the node binary",
-    "system":"The System the node falls under (see eROS_Definitions.h)",
-    "subsystem":"The Subsystem the node falls under (see eROS_Definitions.h)",
-    "component":"The Component the node falls under (see eROS_Definitions.h)"
-}
-```
-
-Note that this can be ran multiple times to create as many nodes as you want.
-
-You can then go to your <ROS WORKSPACE> and run catkin_make.
+To create content from a template, simply use the script ```python scripts\create_from_template.py``` and follow the prompts.
+After the generation of the content is complete, instructions will automatically be provided (or can be viewed in the template under "ExtraInstructions.md") so that you can use this new content in your package.
