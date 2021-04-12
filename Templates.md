@@ -1,4 +1,4 @@
-# Creating a new node from the Base Node
+# Creating content from a Template
 EROS features a few cookie cutter templates.  To use these you will need to install cookiecutter at the following:  https://cookiecutter.readthedocs.io/en/1.7.2/installation.html
 
 # Usage
