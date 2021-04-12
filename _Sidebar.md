@@ -7,11 +7,11 @@
 * [System Monitor](https://github.com/dgitz/eROS/wiki/System-Monitor)
 * [Scripts](https://github.com/dgitz/eROS/wiki/Scripts)
   * [Software Sync](https://github.com/dgitz/eROS/wiki/Software-Sync)
+  * [Template](https://github.com/dgitz/eROS/wiki/Templates)
 * [Arm/Disarm](https://github.com/dgitz/eROS/wiki/Arm-&-Disarm)
 * Base Node/Process
   * [Features](https://github.com/dgitz/eROS/wiki/Base-Node-Features)
   * [General Overview](https://github.com/dgitz/eROS/wiki/Base-Node-Overview)
-  * [Template](https://github.com/dgitz/eROS/wiki/Base-Node-Template)
   * [Node State Progression](https://github.com/dgitz/eROS/wiki/Node-State-Progression)
   * [Messages, Services and Actions](https://github.com/dgitz/eROS/wiki/Base-Node-Messages,-Services-and-Actions))
 * [Master Node](https://github.com/dgitz/eROS/wiki/Master-Node)
