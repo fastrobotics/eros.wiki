@@ -1,7 +1,7 @@
 # EROS
 Welcome to the EROS Wiki!
 
-[Source Code Documentation](https://dgitz.github.io/eROS/)
+[Source Code Documentation](https://dgitz.github.io/eros/)
 
 EROS is: "Enhanced ROS".  For more information on ROS, see: https://www.ros.org/ 
 
