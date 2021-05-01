@@ -32,7 +32,7 @@ The following is a brief guide for setup operations on these different devices.
 1. Follow the typical ROS Melodic install instructions: http://wiki.ros.org/melodic/Installation/Ubuntu
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eROS.git`
-1. Go back to your catkin_ws directory
+1. Go back to your workspace directory
 1. Install all dependencies, build eROS and run unit tests.\
   `rosdep install eros`\
   `catkin_make` \
