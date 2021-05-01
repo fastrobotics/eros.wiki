@@ -29,7 +29,7 @@ The following is a brief guide for setup operations on these different devices.
 1. Install the following dependencies: `sudo apt install libncurses5-dev libncursesw5-dev libtinyxml-dev gpsd libgps-dev gpsd-clients python-gps zip ntp`
 
 # X86_64
-1. Follow the typical ROS Melodic install instructions (use "/home/robot/catkin_ws" as your workspace): http://wiki.ros.org/melodic/Installation/Ubuntu
+1. Follow the typical ROS Melodic install instructions: http://wiki.ros.org/melodic/Installation/Ubuntu
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eROS.git`
 1. Go back to your catkin_ws directory
