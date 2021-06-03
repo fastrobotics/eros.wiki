@@ -13,7 +13,7 @@ The following is a brief guide for setup operations on these different devices.
 1. Follow the typical ROS Melodic install instructions: http://wiki.ros.org/melodic/Installation/Ubuntu
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eROS.git`
-1. Perform either [Manual Setup](#manual-setup)
+1. Perform either [Auto Setup](#auto-setup) or [Manual Setup](#manual-setup)
 1. Go back to your workspace directory
 1. Install all dependencies, build eROS and run unit tests.\
   `rosdep install eros`\
@@ -34,6 +34,7 @@ The following is a brief guide for setup operations on these different devices.
 ## ARMV7L Build Server
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eROS.git`
+1. Perform either [Auto Setup](#auto-setup) or [Manual Setup](#manual-setup)
 1. Go back to your catkin_ws directory
 1. Install all dependencies, build eROS and run unit tests.\
   `rosdep install eros`\
@@ -52,6 +53,9 @@ The following is a brief guide for setup operations on these different devices.
 1. Follow the same setup steps as the X86_64 section.  You may or may not wish to add extra packages, typically the ROS bare-bones setup will be just fine.
 
 # Auto Setup
+1. Go to your workspace/src/eros/ folder and run:
+`python scripts/simple_setup.py`
+
 # Manual Setup
 1. Create the following directories: \
   `mkdir -p ~/config/ # For General Config`\
