@@ -4,7 +4,6 @@ eROS currently supports the following types of devices that can run ROS:
 - Any aarch64 compatible system (uname -m gives: aarch64)  (Jetson Nano...)
 
 Here are some basic assumptions:
-1. eROS assumes that a user account "robot" exists and is the primary account where your ROS packages will live.  If this is not your case then certain config/scripts will be required to be modified.
 1. All directories specified here and in the eROS content can be modified through either config files and in the code itself.  This just assumes the standard installation.
 
 The following is a brief guide for setup operations on these different devices.
