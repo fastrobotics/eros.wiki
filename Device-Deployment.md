@@ -9,29 +9,11 @@ Here are some basic assumptions:
 
 The following is a brief guide for setup operations on these different devices.
 
-# EVERY (ROS) Device:
-1. Create the following directories: \
-  `mkdir -p ~/config/ # For General Config`\
-  `mkdir -p ~/var/log/output/ # For Log output files`\
-  `mkdir -p ~/storage/stage/ # Stage directory for device and system snapshots.`\
-  `mkdir -p ~/storage/DATALOGS/ # Directory to store ROS bag files.`\
-  `mkdir -p ~/storage/SNAPSHOT/DEVICESNAPSHOT/ # Directory to store generated Device Snapshots. `\
-  `mkdir -p ~/storage/SNAPSHOT/SYSTEMSNAPSHOT/ # Directory to store generated System Snapshots. `\
-1. Install the json parser:\
-  `cd ~/`\
-  `mkdir -p other_packages && cd other_packages/`\
-  `git clone https://github.com/nlohmann/json.git`\
-  `cd json`\
-  `mkdir build && cd build`\
-  `cmake ..`\
-  `make`\
-  `sudo make install`
-1. Install the following dependencies: `sudo apt install libncurses5-dev libncursesw5-dev libtinyxml-dev gpsd libgps-dev gpsd-clients python-gps zip ntp`
-
 # X86_64
 1. Follow the typical ROS Melodic install instructions: http://wiki.ros.org/melodic/Installation/Ubuntu
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eROS.git`
+1. Perform either [Manual Setup](#manual-setup)
 1. Go back to your workspace directory
 1. Install all dependencies, build eROS and run unit tests.\
   `rosdep install eros`\
@@ -68,3 +50,23 @@ The following is a brief guide for setup operations on these different devices.
 
 # AARCH 
 1. Follow the same setup steps as the X86_64 section.  You may or may not wish to add extra packages, typically the ROS bare-bones setup will be just fine.
+
+# Auto Setup
+# Manual Setup
+1. Create the following directories: \
+  `mkdir -p ~/config/ # For General Config`\
+  `mkdir -p ~/var/log/output/ # For Log output files`\
+  `mkdir -p ~/storage/stage/ # Stage directory for device and system snapshots.`\
+  `mkdir -p ~/storage/DATALOGS/ # Directory to store ROS bag files.`\
+  `mkdir -p ~/storage/SNAPSHOT/DEVICESNAPSHOT/ # Directory to store generated Device Snapshots. `\
+  `mkdir -p ~/storage/SNAPSHOT/SYSTEMSNAPSHOT/ # Directory to store generated System Snapshots. `\
+1. Install the json parser:\
+  `cd ~/`\
+  `mkdir -p other_packages && cd other_packages/`\
+  `git clone https://github.com/nlohmann/json.git`\
+  `cd json`\
+  `mkdir build && cd build`\
+  `cmake ..`\
+  `make`\
+  `sudo make install`
+1. Install the following dependencies: `sudo apt install libncurses5-dev libncursesw5-dev libtinyxml-dev gpsd libgps-dev gpsd-clients python-gps zip ntp`
