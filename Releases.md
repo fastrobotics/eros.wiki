@@ -10,6 +10,7 @@ Captain Marvel is the latest release for eROS.  Its main features includes:
 * Diagnostics Aggregator and support in System Monitor
 * Better templates
 * Better documentation (Now uses GitHub to host API documentation)
+* Better support for scalable/hierarchial Namespaces
 
 - [CAPTAINMARVEL00](https://github.com/dgitz/eROS/releases/tag/CAPTAINMARVEL00) Released 11-April-2021
 
