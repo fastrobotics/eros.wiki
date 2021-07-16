@@ -1,6 +1,7 @@
 * [Home](https://github.com/dgitz/eROS/wiki)
 * [Releases](https://github.com/dgitz/eROS/wiki/Releases)
 * [Device Deployment](https://github.com/dgitz/eROS/wiki/Device-Deployment)
+* [Configuration](https://github.com/dgitz/eros/wiki/Configuration)
 * [Messages](https://github.com/dgitz/eROS/wiki/Messages)
 * [Diagnostics](https://github.com/dgitz/eROS/wiki/Diagnostics)
 * [Logger](https://github.com/dgitz/eROS/wiki/Logger)
