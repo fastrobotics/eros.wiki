@@ -17,9 +17,11 @@ The following features are currently supported:
   * Shows Device Load Factor (scaled by number of processors on the device) in 1, 5 and 15 min bins.
 * Request System Snapshot (System Snapshot is made up of individual Device Snapshots).
 * View Aggregate of System Diagnostics (press "D" to toggle Task/System mode).
+* View Info based on a specified robot namespace
 # Usage Instructions:
 After building the eros application, simply run:
 ```
-rosrun eros system_monitor
+rosrun eros system_monitor # With no __ns, will use a root namespace.
+rosrun eros system_monitor __ns:=<NAMESPACE> # Run in a namespace, only monitors on this namespace.
 ```
 # Future Features
