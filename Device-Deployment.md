@@ -13,7 +13,7 @@ The following is a brief guide for setup operations on these different devices.
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eros.git`
 1. Perform either [Auto Setup](#auto-setup) or [Manual Setup](#manual-setup)
-1. Install gtest
+1. Install gtest\
   `set -e`\
   `sudo apt-get install -y libgtest-dev`\
   `cd /usr/src/gtest/`\
