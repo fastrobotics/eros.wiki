@@ -13,6 +13,16 @@ The following is a brief guide for setup operations on these different devices.
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eros.git`
 1. Perform either [Auto Setup](#auto-setup) or [Manual Setup](#manual-setup)
+1. Install gtest
+  `set -e`
+  `sudo apt-get install -y libgtest-dev`
+  `cd /usr/src/gtest/`
+  `sudo mkdir build`
+  `cd build`
+  `sudo cmake ..`
+  `sudo make`
+  `sudo make install`
+
 1. Go back to your workspace directory
 1. Install all dependencies, build eROS and run unit tests.\
   `rosdep install eros`\
