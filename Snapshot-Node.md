@@ -23,4 +23,5 @@ In the Snapshot Config xml file, make add all the devices that should report a d
     </SnapshotConfig>
 </SnapshotConfigFile>
 ```
+Every device must have ssh access that doesn't require a password.
 # Future Features
