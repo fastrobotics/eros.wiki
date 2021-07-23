@@ -29,3 +29,7 @@
 * Sync to Child
 * Build
 * Launch (NO, not part of this process)
+
+# Other
+* Better class design
+* Doxygen comments
