@@ -25,4 +25,4 @@
 # Target Actions
 * Sync to Child
 * Build
-* Launch
+* Launch (NO, not part of this process)
