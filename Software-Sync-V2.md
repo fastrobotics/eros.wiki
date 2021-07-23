@@ -17,3 +17,12 @@
   * If not, sync config and source
 * Config file is optional, specify everything in commands with default parameters.
 * All file/folders to be transferred are put in one big list, which is then looped on to actually transfer.
+* File config mode just calls manual mode functions, so thats always tested.
+* Transfer mode:
+  * Push (now)
+  * Pull (future)
+
+# Target Actions
+* Sync to Child
+* Build
+* Launch
