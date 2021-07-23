@@ -9,6 +9,9 @@
 * load file
   * specify target (or all)
   * Device with child devices
+* User name
+* Hostname
+
 
 # Functionality
 * Config, Source, Binary files
