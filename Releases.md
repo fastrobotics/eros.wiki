@@ -12,6 +12,7 @@ Captain Marvel is the latest release for eROS.  Its main features includes:
 * Better documentation (Now uses GitHub to host API documentation)
 * Better support for scalable/hierarchial Namespaces
 
+- [CAPTAINMARVEL01](https://github.com/dgitz/eROS/releases/tag/CAPTAINMARVEL01) Released 25-July-2021
 - [CAPTAINMARVEL00](https://github.com/dgitz/eROS/releases/tag/CAPTAINMARVEL00) Released 11-April-2021
 
 ## BLACKWIDOW
