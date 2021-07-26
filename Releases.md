@@ -1,4 +1,4 @@
-# [Software Release Notes](https://github.com/dgitz/eros/blob/master/release_notes.txt)
+# **[Software Release Notes](https://github.com/dgitz/eros/blob/master/release_notes.txt)**
 ## ELECTRA (Not Released Yet...)
 
 ## DOCTORSTRANGE (Not Released Yet...)
