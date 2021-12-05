@@ -1,5 +1,10 @@
 # Configuration
 ## Requirements
+* System Master and Slave Launch files must have an argument: `device_hostname` defined, like this:
+```
+<arg name="device_hostname" value="$(env ROS_HOSTNAME)"/>
+```
+  * ROS_HOSTNAME is typical, but not required.
 * Node Launch files must have an argument: `robot_namespace` defined, like this:
 ```xml
 <arg name="robot_namespace" value="MACH1" />
