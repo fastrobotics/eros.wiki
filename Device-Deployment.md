@@ -9,7 +9,7 @@ Here are some basic assumptions:
 The following is a brief guide for setup operations on these different devices.
 
 # X86_64
-1. Follow the typical ROS Melodic install instructions: http://wiki.ros.org/melodic/Installation/Ubuntu
+1. Follow the typical ROS Noetic install instructions: http://wiki.ros.org/noetic/Installation/Ubuntu
 1. Go to your workspace/src folder and clone eROS: \
   `git clone https://github.com/dgitz/eros.git`
 1. Perform either [Auto Setup](#auto-setup) or [Manual Setup](#manual-setup)
