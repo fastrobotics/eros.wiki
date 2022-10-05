@@ -5,6 +5,14 @@ Welcome to the EROS Wiki!
 
 EROS is: "Enhanced ROS".  For more information on ROS, see: https://www.ros.org/ 
 
+## ROS Version Support
+eROS will target ROS Noetic for future releases.
+
+eROS Support for ROS Melodic is Limited.  Final planned release is [CAPTAINMARVEL02](https://github.com/dgitz/eros/releases/tag/CAPTAINMARVEL02) and code branch [melodic-devel](https://github.com/dgitz/eros/tree/melodic-devel)
+
+
+## Overview
+
 ROS is a great tool for developing software for robotics.  However there are definitely features lacking in ROS that I have encountered over the years, starting with my first forays into ROS Diamondback back in the day.  After more than 25 years of robotics development, I've found that the biggest hurdle with developing robots is knowing exactly what is going on with a robot (good or bad), in a timely fashion.  
 
 The purpose of EROS is the following:
@@ -12,6 +20,9 @@ The purpose of EROS is the following:
 * Make developing robot software easier
 * Make troubleshooting robot software easier
 * Make robot software more resilient
+
+
+
 
 **Sister Repositories:**
 
