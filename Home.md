@@ -8,7 +8,7 @@ EROS is: "Enhanced ROS".  For more information on ROS, see: https://www.ros.org/
 ## ROS Version Support
 eROS will target ROS Noetic for future releases.
 
-eROS Support for ROS Melodic is Limited.  Final planned release is [CAPTAINMARVEL02](https://github.com/dgitz/eros/releases/tag/CAPTAINMARVEL02) and code branch [melodic-devel](https://github.com/dgitz/eros/tree/melodic-devel)
+eROS Support for ROS Melodic is limited.  Final planned release is [CAPTAINMARVEL02](https://github.com/dgitz/eros/releases/tag/CAPTAINMARVEL02) and code branch [melodic-devel](https://github.com/dgitz/eros/tree/melodic-devel)
 
 
 ## Overview
