@@ -9,7 +9,7 @@
 * [Logger](https://github.com/dgitz/eROS/wiki/Logger)
 * [System Monitor](https://github.com/dgitz/eROS/wiki/System-Monitor)
 * [Scripts](https://github.com/dgitz/eROS/wiki/Scripts)
-  * [Development Tools](https://github.com/dgitz/eROS/DevTools)
+  * [Development Tools](https://github.com/dgitz/eROS/wiki/DevTools)
   * [Software Sync](https://github.com/dgitz/eROS/wiki/Software-Sync)
   * [Stop & Shutdown](https://github.com/dgitz/eros/wiki/Stop-and-Shutdown)
   * [Template](https://github.com/dgitz/eROS/wiki/Templates)
