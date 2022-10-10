@@ -39,3 +39,4 @@ Includes:
 }
 ```
 ![](https://github.com/dgitz/eros/blob/master/doc/BaseNode/output/BaseNodeClassDiagram.svg)
+![](https://github.com/dgitz/eros/blob/master/doc/CustomNode/output/CustomNodeClassDiagram.svg)
