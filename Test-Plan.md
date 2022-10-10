@@ -28,6 +28,7 @@ Applies To:
 | --- | --- | --- |
 | Run System Monitor | Run System Launch Files and then run System Monitor. | <ul><li>System Monitor runs without error.</li></ul> |
 
+## Performance Tests
 Applies To:
 * Master Node
 * Safety Node
@@ -36,7 +37,6 @@ Applies To:
 * Snapshot Node
 * System Monitor
 
-## Performance Tests
 | Test | Description | Checks |
 | --- | --- | --- |
 | Check for Memory leaks, CPU Usage | Run System Launch Files and then run System Monitor. | <ul><li>Run for 1 hour.</li><li>Validate CPU, RAM Usage from Data Logs.</li></ul>
