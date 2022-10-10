@@ -10,6 +10,7 @@ The EROS Logger has the following features:
 * Logger can take as an input either "std::string" or a Diagnostic.
 * Can be used in a Node or in a Unit Test
 
+![](https://github.com/dgitz/eros/blob/master/output/LoggerClassDiagram.svg)
 # Examples:
 ```
 logger->log_notice("Hello World");
