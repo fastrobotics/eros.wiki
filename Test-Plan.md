@@ -7,6 +7,11 @@
 | --- | --- | --- |
 | Multiple Unit Tests | Run Unit Tests multiple times to look for intermittent failures. | <ul><li>All Unit Tests Pass</li></ul> |
 
+### Instructions:
+Run Regression Tests:<br>
+`roscd eros`<br>
+`./scripts/dev_tools.sh regression`
+
 ## Usage Tests
 Applies To:
 * Master Node
