@@ -1,5 +1,6 @@
 * [Home](https://github.com/dgitz/eROS/wiki)
 * [Releases](https://github.com/dgitz/eROS/wiki/Releases)
+  * [Release Process](https://github.com/dgitz/eros/wiki/Release-Process)
   * [Test Plan](https://github.com/dgitz/eros/wiki/Test-Plan)
 * [Issues](https://github.com/dgitz/eros/wiki/Issues)
 * [Migration Guide](https://github.com/dgitz/eros/wiki/Migration-Guide)
