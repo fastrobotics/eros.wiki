@@ -38,4 +38,4 @@ Includes:
  * Read node specific configuration values from other config files.
 }
 ```
-
+![](https://github.com/dgitz/eros/blob/master/doc/BaseNode/output/BaseNodeClassDiagram.svg)
