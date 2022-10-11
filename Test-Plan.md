@@ -25,7 +25,15 @@ Applies To:
 | Run individual Nodes | Run individual Node Launch Files. | <ul><li>All Nodes can be run individually.</li><li>All Nodes run without error.</li></ul>
 | Run System Launch | All Nodes can be ran together via a single System Launch File. | <ul><li>System Launch starts all Nodes.</li><li>All Nodes run without error.</li></ul> |
 
-### Instructions
+### Instructions: Individual Node Tests
+#### Terminal 1:
+`cd <catkin workspace>`<br>
+`roscore`
+#### Terminal 2:
+`cd <catkin workspace>`<br>
+`roslaunch eros master_node.launch` 
+
+### Instructions: System Launch Tests
 `cd <catkin workspace>`<br>
 
 
