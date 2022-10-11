@@ -25,6 +25,10 @@ Applies To:
 | Run individual Nodes | Run individual Node Launch Files. | <ul><li>All Nodes can be run individually.</li><li>All Nodes run without error.</li></ul>
 | Run System Launch | All Nodes can be ran together via a single System Launch File. | <ul><li>System Launch starts all Nodes.</li><li>All Nodes run without error.</li></ul> |
 
+### Instructions
+`cd <catkin workspace>`<br>
+
+
 ## Utility Tests
 Applies To:
 * System Monitor
