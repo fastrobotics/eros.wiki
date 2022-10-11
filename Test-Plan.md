@@ -33,6 +33,22 @@ Applies To:
 `cd <catkin workspace>`<br>
 `roslaunch eros master_node.launch` 
 
+#### Terminal 3:
+`cd <catkin workspace>`<br>
+`roslaunch eros diagnostic_node.launch`
+
+#### Terminal 4:
+`cd <catkin workspace>`<br>
+`roslaunch eros safety_node.launch`
+
+#### Terminal 5:
+`cd <catkin workspace>`<br>
+`roslaunch eros datalogger_node.launch`
+
+#### Terminal 5:
+`cd <catkin workspace>`<br>
+`roslaunch eros snapshot_node.launch`
+
 ### Instructions: System Launch Tests
 `cd <catkin workspace>`<br>
 
