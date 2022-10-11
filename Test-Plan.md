@@ -62,6 +62,15 @@ Applies To:
 | --- | --- | --- |
 | Run System Monitor | Run System Launch Files and then run System Monitor. | <ul><li>System Monitor runs without error.</li></ul> |
 
+### Instructions: System Monitor Tests
+#### Terminal 1:
+`cd <catkin workspace>`<br>
+`roslaunch eros launch_master.launch`
+
+#### Terminal 2:
+`cd <catkin workspace>`<br>
+`rosrun eros system_monitor`
+
 ## Performance Tests
 Applies To:
 * Master Node
