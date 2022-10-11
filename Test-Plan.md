@@ -51,6 +51,7 @@ Applies To:
 
 ### Instructions: System Launch Tests
 `cd <catkin workspace>`<br>
+`roslaunch eros launch_master.launch`
 
 
 ## Utility Tests
