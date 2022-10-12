@@ -3,11 +3,10 @@
 (Not Released Yet...)
 
 ## DOCTORSTRANGE 
-(Not Released Yet...)
 Doctor Strage is a future planned release for eROS.  Its main features will include:
 * Support for ROS Noetic
 
- [DOCTORSTRANGE00](?)
+ [DOCTORSTRANGE00](https://github.com/dgitz/eROS/releases/tag/DOCTORSTRANGE00) (Not Released Yet)
 
 ## ** CAPTAINMARVEL
 Captain Marvel is the latest release for eROS.  Its main features includes:
