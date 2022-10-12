@@ -1,7 +1,9 @@
 # _**[Software Release Notes](https://github.com/dgitz/eros/blob/master/release_notes.txt)**_
-## ELECTRA (Not Released Yet...)
+## ELECTRA
+(Not Released Yet...)
 
-## DOCTORSTRANGE (Not Released Yet...)
+## DOCTORSTRANGE 
+(Not Released Yet...)
 Doctor Strage is a future planned release for eROS.  Its main features will include:
 * Support for ROS Noetic
 
