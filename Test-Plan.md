@@ -5,7 +5,7 @@
 ## Regression Tests
 | Test | Description | Checks |
 | --- | --- | --- |
-| Multiple Unit Tests | Run Unit Tests multiple times to look for intermittent failures. | <ul><li>All Unit Tests Pass</li></ul> |
+| Multiple Unit Tests | Run Unit Tests 10 times to look for intermittent failures. | <ul><li>All Unit Tests Pass</li></ul> |
 
 ### Instructions:
 Run Regression Tests:<br>
