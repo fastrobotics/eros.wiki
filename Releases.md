@@ -3,13 +3,13 @@
 (Not Released Yet...)
 
 ## DOCTORSTRANGE 
-Doctor Strage is a future planned release for eROS.  Its main features will include:
+Doctor Strange is the latest release for eROS.  Its main features will include:
 * Support for ROS Noetic
 
  [DOCTORSTRANGE00](https://github.com/dgitz/eROS/releases/tag/DOCTORSTRANGE00) (Not Released Yet)
 
 ## ** CAPTAINMARVEL
-Captain Marvel is the latest release for eROS.  Its main features includes:
+Captain Marvel is the last release that supports Ubuntu 18.04/ROS Melodic.  Its main features includes:
 * Support for better software synchronization abilities
 * Device and System Snapshot
 * Diagnostics Aggregator and support in System Monitor
