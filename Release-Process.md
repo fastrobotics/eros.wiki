@@ -16,6 +16,7 @@
 1. Update Wiki with Release Information
    - Code Coverage
    - Release Tags/links
+   - Activities
 
 
 DONE!
