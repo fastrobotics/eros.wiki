@@ -11,10 +11,11 @@
 1. Update Development Pipeline for US, and push (to check Pipeline)
 1. Create PR and run in Pipeline
 1. Merge to master
+1. Create PR to noetic-devel and merge
 1. Create and push Tag
 1. Update Wiki with Release Information
    - Code Coverage
    - Release Tags/links
-1. Create PR to noetic-devel and merge
+
 
 DONE!
