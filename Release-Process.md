@@ -5,6 +5,7 @@
    - If any "hard" bugs, pause story, resolve, and then start over.
 1. Update Release Notes
 1. Update plantuml images
+   `./scripts/dev_tools plantuml
 1. Update Development Pipeline for US, and push (to check Pipeline)
 1. Create PR and run in Pipeline
 1. Merge to master
