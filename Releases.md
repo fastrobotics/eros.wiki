@@ -5,6 +5,8 @@
 ## DOCTORSTRANGE 
 Doctor Strange is the latest release for eROS.  Its main features will include:
 * Support for ROS Noetic
+* More rigorous validation/regression tests
+* Pipeline based validation
 
  [DOCTORSTRANGE00](https://github.com/dgitz/eROS/releases/tag/DOCTORSTRANGE00) (Not Released Yet)
 
