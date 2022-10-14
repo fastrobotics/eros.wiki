@@ -2,7 +2,7 @@
 ## ELECTRA
 (Not Released Yet...)
 
-## DOCTORSTRANGE 
+## ** DOCTORSTRANGE 
 Doctor Strange is the latest release for eROS.  Its main features will include:
 * Support for ROS Noetic
 * More rigorous validation/regression tests
@@ -13,7 +13,7 @@ _**Releases**_:<br>
    - Code Coverage:
    - Activities: 10 Stories, 3 Bugs
 
-## ** CAPTAINMARVEL
+## CAPTAINMARVEL
 Captain Marvel is the last release that supports Ubuntu 18.04/ROS Melodic.  Its main features includes:
 * Support for better software synchronization abilities
 * Device and System Snapshot
