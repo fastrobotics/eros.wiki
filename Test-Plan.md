@@ -54,9 +54,13 @@ Applies To:
 
 #### Terminal 5:
 `cd <catkin workspace>`<br>
-`roslaunch eros snapshot_node.launch` <br>
+`roslaunch eros snapshot_node_master.launch` <br>
 >>> Look for any errors, then kill.
 
+#### Terminal 6:
+`cd <catkin workspace>`<br>
+`roslaunch eros snapshot_node_slave.launch` <br>
+>>> Look for any errors, then kill.
 
 ### Instructions: System Launch Tests
 `cd <catkin workspace>`<br>
