@@ -31,23 +31,32 @@ Applies To:
 `roscore`
 #### Terminal 2:
 `cd <catkin workspace>`<br>
-`roslaunch eros master_node.launch` 
+`roslaunch eros master_node.launch` <br>
+>>> Look for any errors, then kill.
 
 #### Terminal 3:
 `cd <catkin workspace>`<br>
-`roslaunch eros diagnostic_node.launch`
+`roslaunch eros diagnostic_node.launch` <br>
+>>> Look for any errors, then kill.
+
 
 #### Terminal 4:
 `cd <catkin workspace>`<br>
-`roslaunch eros safety_node.launch`
+`roslaunch eros safety_node.launch` <br>
+>>> Look for any errors, then kill.
+
 
 #### Terminal 5:
 `cd <catkin workspace>`<br>
-`roslaunch eros datalogger_node.launch`
+`roslaunch eros datalogger_node.launch` <br>
+>>> Look for any errors, then kill.
+
 
 #### Terminal 5:
 `cd <catkin workspace>`<br>
-`roslaunch eros snapshot_node.launch`
+`roslaunch eros snapshot_node.launch` <br>
+>>> Look for any errors, then kill.
+
 
 ### Instructions: System Launch Tests
 `cd <catkin workspace>`<br>
