@@ -17,6 +17,9 @@
    - Code Coverage
    - Release Tags/links
    - Activities
+   - Test Results Page:
+     * Code Coverage
+     * Performance Analysis
 
 
 DONE!
