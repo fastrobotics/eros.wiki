@@ -100,7 +100,7 @@ Applies To:
 `roslaunch eros launch_master.launch`
 
 >>> Let run for 1 Hour, Then:
-Follow: ![Log Analysis](https://github.com/dgitz/eros/wiki/LogAnalysis) and Save Images to:
+Follow: [Log Analysis](https://github.com/dgitz/eros/wiki/LogAnalysis) and Save Images to:
 
 
 | Test | Description | Checks |
