@@ -99,10 +99,10 @@ Applies To:
 `cd <catkin workspace>`<br>
 `roslaunch eros launch_master.launch`
 
->>> Let run for 1 Hour, Then:
+>>> Let run for at least 4 hours, Then:
 Follow: [Log Analysis](https://github.com/dgitz/eros/wiki/LogAnalysis) and Save Images to Wiki
 
 
 | Test | Description | Checks |
 | --- | --- | --- |
-| Check for Memory leaks, CPU Usage | Run System Launch Files and then run System Monitor. | <ul><li>Run for 1 hour.</li><li>Validate CPU, RAM Usage from Data Logs.</li></ul>
+| Check for Memory leaks, CPU Usage | Run System Launch Files and then run System Monitor. | <ul><li>Run for 4 hours.</li><li>Validate CPU, RAM Usage from Data Logs.</li></ul>
