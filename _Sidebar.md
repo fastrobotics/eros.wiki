@@ -14,6 +14,7 @@
   * [Development Tools](https://github.com/dgitz/eROS/wiki/DevTools)
   * [Software Sync](https://github.com/dgitz/eROS/wiki/Software-Sync)
   * [Stop & Shutdown](https://github.com/dgitz/eros/wiki/Stop-and-Shutdown)
+  * [Log Analysis](https://github.com/dgitz/eros/wiki/LogAnalysis)
   * [Template](https://github.com/dgitz/eROS/wiki/Templates)
 * [Arm/Disarm](https://github.com/dgitz/eROS/wiki/Arm-&-Disarm)
 * Base Node/Process
