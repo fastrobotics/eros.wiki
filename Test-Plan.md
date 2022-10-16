@@ -93,6 +93,16 @@ Applies To:
 * Snapshot Node
 * System Monitor
 
+### Instructions: Performance Tests
+1. Change `datalogger_node.launch` parameter `SnapshotMode` to `false`
+#### Terminal 1:
+`cd <catkin workspace>`<br>
+`roslaunch eros launch_master.launch`
+
+>>> Let run for 1 Hour, Then:
+Follow: ![Log Analysis](https://github.com/dgitz/eros/wiki/LogAnalysis) and Save Images to:
+
+
 | Test | Description | Checks |
 | --- | --- | --- |
 | Check for Memory leaks, CPU Usage | Run System Launch Files and then run System Monitor. | <ul><li>Run for 1 hour.</li><li>Validate CPU, RAM Usage from Data Logs.</li></ul>
