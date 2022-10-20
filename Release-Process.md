@@ -8,6 +8,14 @@
    - `./scripts/dev_tools update`
 1. Update plantuml images
    - `./scripts/dev_tools plantuml`
+1. Perform a Clean Build
+   - `roscd eros`
+   - `rm -r -f build/ devel/`
+   - `catkin_make`
+   - `catkin_make tests`
+   - `catkin_make run_tests`
+1. Check Test Results:
+   - `catkin_test_results build/test_results/`
 1. Run Code Coverage Scan
    - `./scripts/dev_tools code_coverage`
 1. Update Development Pipeline for US, and push (to check Pipeline)
