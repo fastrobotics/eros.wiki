@@ -2,6 +2,12 @@
 * Run various manual and automated tests to ensure consistency and robustness of content
 
 # Test Cases
+## Documentation Tests
+| Test | Description | Checks |
+| --- | --- | --- |
+| Release Notes | Check Validity of Release Notes | <ul><li>Check that all stories and bugs completed are in Release Notes.</li></ul> |
+
+
 ## Regression Tests
 | Test | Description | Checks |
 | --- | --- | --- |
