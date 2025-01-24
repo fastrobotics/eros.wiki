@@ -19,7 +19,7 @@ Applications may also have their own use cases for diagnostics:
 * A Node may report 0, some or diagnostics for every diagnostic type.
   * Prefer to have every Node report the following Diagnostic Types (but not required): SOFTWARE,COMMUNICATIONS,DATA_STORAGE,SYSTEM_RESOURCE
 
-# Diagnostic Structure
+# [DiagnosticDefinition Structure](https://dgitz.github.io/eros/structeros_1_1Diagnostic_1_1DiagnosticDefinition.html)
 The following data should be common across all diagnostics defined on a single node:
   * Device Name: The name of the device that the node is currently running on.
   * Node Name: The unique name of the node that has an instance of a Diagnostics Class.
@@ -32,6 +32,8 @@ The following data should be common across all diagnostics defined on a single n
   * Level: Each Diagnostic should have a Level attached to it.
   * Message: A enum containing a summary of the Diagnostic.
   * Description: A human readable string representing the diagnostic.
+
+# 
 
 ![](https://github.com/dgitz/eros/blob/master/doc/Diagnostic/output/DiagnosticClassDiagram.svg)
 
