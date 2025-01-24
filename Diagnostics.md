@@ -26,15 +26,14 @@ The following data should be common across all diagnostics defined on a single n
   * System
   * Subsystem
   * Component
+
+Multiple Diagnostics can be enabled on a Node.  These diagnostics will have the following additional fields:
+  * Diagnostic Type
+  * Message
+  * Level
+  * Description
+
 For more information on the DiagnosticDefinition, check out the [source definition](https://dgitz.github.io/eros/structeros_1_1Diagnostic_1_1DiagnosticDefinition.html)
-
-* Multiple Diagnostics can be enabled on a Node.  These diagnostics will have the following additional fields:
-  * Diagnostic Type: The enum of a Diagnostic Type that the node reports.  A Node can report a diagnostic on multiple diagnostic types.
-  * Level: Each Diagnostic should have a Level attached to it.
-  * Message: A enum containing a summary of the Diagnostic.
-  * Description: A human readable string representing the diagnostic.
-
-# 
 
 ![](https://github.com/dgitz/eros/blob/master/doc/Diagnostic/output/DiagnosticClassDiagram.svg)
 
