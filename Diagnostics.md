@@ -1,3 +1,10 @@
+# TOC
+- [Diagnostics Overview](#diagnostics-overview)
+- [Diagnostics Philosophy](#eros-diagnostic-philosophy)
+- [Structure](#diagnostic-structure)
+- [Examples](#examples)
+- [Future Feature List](#future-feature-list)
+
 # Diagnostics Overview
 Diagnostics seem to be more of an after-thought when developing typical ROS applications.  In EROS, Diagnostics are front and center.
 
@@ -21,19 +28,79 @@ Applications may also have their own use cases for diagnostics:
 
 # Diagnostic Structure
 The following data should be common across all diagnostics defined on a single node:
-  * Device Name: The name of the device that the node is currently running on.
-  * Node Name: The unique name of the node that has an instance of a Diagnostics Class.
-  * System: The enum of a System the node represents.  See: 
-  * Subsystem: The enum of a Subsystem that that node represents:
-  * Component: The enum of a Component that the node represents:
+  * Device Name
+  * Node Name
+  * System
+  * Subsystem
+  * Component
 
-* Multiple Diagnostics can be enabled on a Node.  These diagnostics will have the following additional fields:
-  * Diagnostic Type: The enum of a Diagnostic Type that the node reports.  A Node can report a diagnostic on multiple diagnostic types.
-  * Level: Each Diagnostic should have a Level attached to it.
-  * Message: A enum containing a summary of the Diagnostic.
-  * Description: A human readable string representing the diagnostic.
+Multiple Diagnostics can be enabled on a Node.  These diagnostics will have the following additional fields:
+  * Diagnostic Type
+  * Level
+  * Message
+  * Description
+
+More information can be found at [eros::Diagnostic Class Reference](https://dgitz.github.io/eros/classeros_1_1Diagnostic.html).
 
 ![](https://github.com/dgitz/eros/blob/master/doc/Diagnostic/output/DiagnosticClassDiagram.svg)
+
+# Examples
+## Node Initialization
+The following illustrates how to initialize an EROS Node to attach a Node to a Diagnostic System, Subsystem, and Component.
+
+```code
+  process->initialize(...,
+                        DIAGNOSTIC_SYSTEM,
+                        DIAGNOSTIC_SUBSYSTEM,
+                        DIAGNOSTIC_COMPONENT,
+                        ...);
+```
+
+The following illustrates how to enable diagnostics for specific Diagnostic Types.
+
+```code
+  std::vector<Diagnostic::DiagnosticType> diagnostic_types;
+  diagnostic_types.push_back(Diagnostic::DiagnosticType::SOFTWARE);
+  diagnostic_types.push_back(Diagnostic::DiagnosticType::DATA_STORAGE);
+  diagnostic_types.push_back(Diagnostic::DiagnosticType::SYSTEM_RESOURCE);
+  diagnostic_types.push_back(Diagnostic::DiagnosticType::COMMUNICATIONS);
+  process->enable_diagnostics(diagnostic_types);
+```
+
+## Update a specific Diagnostic Type
+The following illustrates how to update a specific Diagnostic Type.  This will over-write the current Diagnostic Type with this new information.
+
+```code
+ diag = process->update_diagnostic(Diagnostic::DiagnosticType::DATA_STORAGE,
+                                      Level::Type::INFO,
+                                      Diagnostic::Message::NOERROR,
+                                      "All Configuration Files Loaded.");
+```
+
+## Instantiate a new Diagnostic
+The following illustrates how to instantiate a new Diagnostic.
+
+```code
+ Diagnostic::DiagnosticDefinition diag("Device1",
+                                        "Node1",
+                                        System::MainSystem::ROVER,
+                                        System::SubSystem::ROBOT_CONTROLLER,
+                                        System::Component::COMMUNICATION,
+                                        Diagnostic::DiagnosticType::REMOTE_CONTROL,
+                                        Diagnostic::Message::INITIALIZING,
+                                        Level::Type::WARN,
+                                        "Msg1");
+```
+
+## Log a Diagnostic
+The following illustrates how to log a diagnostic.  Note that the Logger will only log a diagnostic if the diagnostic level is equal or higher than the current logger threshold level.
+
+```code
+if (diag.level > Level::Type::NOTICE) {
+        logger->log_diagnostic(diag);
+}
+```
+
 
 # Future Feature List
 * Diagnostic Aggregator: Collects diagnostics on system and aggregates on Diagnostic Type.
