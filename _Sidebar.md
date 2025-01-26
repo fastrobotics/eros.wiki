@@ -1,7 +1,8 @@
 * [Home](https://github.com/dgitz/eROS/wiki)
 * [Releases](https://github.com/dgitz/eROS/wiki/Releases)
   * [Release Process](https://github.com/dgitz/eros/wiki/Release-Process)
-  * [Test Plan](https://github.com/dgitz/eros/wiki/Test-Plan)
+  * Test Plan
+    - [Test Plan Archive](https://github.com/dgitz/eros/wiki/Test-Plan-Archive)
   * Test Results
     * [DoctorStrange](https://github.com/dgitz/eros/wiki/TestResults_DoctorStrange)
 * [Issues](https://github.com/dgitz/eros/wiki/Issues)
