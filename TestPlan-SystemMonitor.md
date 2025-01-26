@@ -1,4 +1,4 @@
-# Test Plan: Sanity Check
+# Test Plan: System Monitor
 ## Test Plan Variables
 
 
