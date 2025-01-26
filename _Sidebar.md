@@ -3,6 +3,8 @@
   * [Release Process](https://github.com/dgitz/eros/wiki/Release-Process)
   * Test Plan
     - [Sanity Check](https://github.com/dgitz/eros/wiki/TestPlan-SanityCheck)
+    - [System Monitor](https://github.com/dgitz/eros/wiki/TestPlan-SystemMonitor)
+    - [System Snapshot](https://github.com/dgitz/eros/wiki/TestPlan-SystemSnapshot)
     - [Test Plan Archive](https://github.com/dgitz/eros/wiki/Test-Plan-Archive)
   * Test Results
     * [DoctorStrange](https://github.com/dgitz/eros/wiki/TestResults_DoctorStrange)
