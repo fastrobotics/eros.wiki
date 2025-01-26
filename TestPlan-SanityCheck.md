@@ -36,7 +36,7 @@ catkin_test_results build/test_results/
 ```
 >>> Should yield no failing tests.
 
-4. Verify ROS package built
+4. Verify ROS package built and setup correctly
 ```code
 roscd eros
 ```
@@ -47,4 +47,24 @@ roscd eros
 ```code
 cd ~/git/test_workspaces/catkin_ws/
 source devel/setup.bash
+roslaunch eros launch_master.launch
 ```
+>>> All console output for Nodes is at a NOTICE or Lower.
+
+>>> No nodes crashed
+
+2. Start System Monitor
+Open a new terminal and run:
+```code
+cd ~/git/test_workspaces/catkin_ws/
+source devel/setup.bash
+rosrun eros system_monitor
+```
+>>> All nodes are in a RUNNING state
+
+>>> The following Nodes are listed:
+- Master Node
+- Diagnostics Node
+- Datalogger Node
+- Safety Node
+- Snapshot Node
