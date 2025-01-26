@@ -60,7 +60,6 @@ cd ~/git/test_workspaces/catkin_ws/
 source devel/setup.bash
 rosrun eros system_monitor
 ```
->>> All nodes are in a RUNNING state
 
 >>> The following Nodes are listed:
 - Master Node
@@ -68,3 +67,6 @@ rosrun eros system_monitor
 - Datalogger Node
 - Safety Node
 - Snapshot Node
+
+>>> All nodes are in a RUNNING state
+
