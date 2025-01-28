@@ -32,4 +32,4 @@
 * [Diagnostic Node](https://github.com/dgitz/eROS/wiki/Diagnostic-Node)
 * [Data Logger](https://github.com/dgitz/eROS/wiki/Data-Logger)
 * [Snapshot Node](https://github.com/dgitz/eROS/wiki/Snapshot-Node)
-* [Safety Node](Nodes/Safety-Node.md)
+* [Safety Node](https://github.com/dgitz/eROS/wiki/Safety-Node)
