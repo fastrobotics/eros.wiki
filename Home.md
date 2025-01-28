@@ -1,5 +1,5 @@
 # EROS
-[[Issues|Issues]]
+[Issues](Issues)
 
 Welcome to the EROS Wiki!
 [![Release](https://github.com/dgitz/eros/actions/workflows/Release.yml/badge.svg)](https://github.com/dgitz/eros/actions/workflows/Release.yml)
